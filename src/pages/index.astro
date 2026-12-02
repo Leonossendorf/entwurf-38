@@ -51,7 +51,7 @@ const neues = (await getCollection('aktuelles')).sort((a, b) => b.data.datum.get
         <h1 id="held-titel">Golf im Schatten der Burg Bentheim</h1>
         <p class="held__satz">{club.claim} 18 Bahnen an der deutsch-niederländischen Grenze, offen für Neugierige, Gäste und Mitglieder.</p>
         <div class="knopfreihe">
-          <a class="knopf knopf--voll" href="/golf-entdecken/">Golf kostenlos ausprobieren</a>
+          <a class="knopf knopf--voll" href="/golf-entdecken/">Golf ausprobieren</a>
           <a class="knopf knopf--rand" href={club.pccaddie.startzeit} rel="noopener">Startzeit buchen</a>
         </div>
       </div>
@@ -68,7 +68,7 @@ const neues = (await getCollection('aktuelles')).sort((a, b) => b.data.datum.get
           <div class="weg__inhalt">
             <span class="weg__fuer">Neu beim Golf</span>
             <h3>Golf ausprobieren</h3>
-            <p class="weg__info">Die Golfentdeckungsreise ist kostenlos und unverbindlich. Freizeitkleidung und Sportschuhe reichen.</p>
+            <p class="weg__info">Bei der Golfentdeckungsreise zwei Stunden ausprobieren, für 15 € mit Leihschlägern. Freizeitkleidung und Sportschuhe reichen.</p>
             {naechstesEntdecken && <span class="weg__live"><Symbol name="kalender" />Nächster Termin: {naechstesEntdecken}</span>}
             <span class="weg__mehr">So läuft es ab</span>
           </div>

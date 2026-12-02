@@ -16,7 +16,7 @@
       "id": "lernen",
       "titel": "Golf lernen",
       "links": [
-        { "titel": "Golf entdecken", "text": "Kostenlos ausprobieren", "href": "/golf-entdecken/" },
+        { "titel": "Golf entdecken", "text": "Unverbindlich ausprobieren", "href": "/golf-entdecken/" },
         { "titel": "Platzreife", "text": "Der Kurs zur Spielberechtigung", "href": "/platzreife/" },
         { "titel": "Golfschule", "text": "Golflehrer, Einzelstunden, Kurse", "href": "/golfschule/" },
         { "titel": "Kinder und Jugend", "text": "Training dienstags und donnerstags", "href": "/kinder-und-jugend/" }

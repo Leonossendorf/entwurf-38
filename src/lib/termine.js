@@ -134,7 +134,18 @@ export function eigeneAufklappen(liste, heute = new Date()) {
 export function zusammenfuehren(pcc, eigene, heute = new Date(), tageVoraus = 400) {
   const heuteIso = iso(zeitteile(heute));
   const grenze = iso(zeitteile(new Date(heute.getTime() + tageVoraus * 86400000)));
-  const alle = [...pcc, ...eigeneAufklappen(eigene, heute)].filter((t) => (t.bis || t.datum) >= heuteIso && t.datum <= grenze);
+  // Eigene Einträge mit "pccaddie" (Teil des Titels) entfallen, sobald PC CADDIE am selben Tag einen passenden Termin führt.
+  // Bild und Bildtitel (z. B. das Plakat) gehen dann auf den PC-CADDIE-Termin über.
+  const pccKopie = pcc.map((t) => ({ ...t }));
+  const eigen = eigeneAufklappen(eigene, heute).filter((e) => {
+    if (!e.pccaddie) return true;
+    const muster = new RegExp(e.pccaddie, 'i');
+    const treffer = pccKopie.find((t) => t.datum === e.datum && muster.test(t.titel || ''));
+    if (!treffer) return true;
+    if (e.bild && !treffer.bild) Object.assign(treffer, { bild: e.bild, bildtitel: e.bildtitel });
+    return false;
+  });
+  const alle = [...pccKopie, ...eigen].filter((t) => (t.bis || t.datum) >= heuteIso && t.datum <= grenze);
   alle.sort((a, b) => (a.datum + (a.uhrzeit || '00:00')).localeCompare(b.datum + (b.uhrzeit || '00:00')));
   return alle;
 }

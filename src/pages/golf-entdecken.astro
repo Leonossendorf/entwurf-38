@@ -7,15 +7,15 @@ import Kontaktformular from '../components/Kontaktformular.astro';
 import Bild from '../components/Bild.astro';
 import club from '../data/club.json';
 ---
-<Basis titel="Golf entdecken" beschreibung="Golf kostenlos und unverbindlich ausprobieren: die Golfentdeckungsreise im Golfclub Euregio Bad Bentheim.">
-  <Seitenkopf titel="Golf entdecken" text="Kostenlos und unverbindlich ausprobieren, ob Golf etwas für Sie ist." bild="putten" bildAlt="" bereich={{ titel: 'Golf lernen' }} />
+<Basis titel="Golf entdecken" beschreibung="Golf unverbindlich ausprobieren für 15 € pro Person: die Golfentdeckungsreise im Golfclub Euregio Bad Bentheim.">
+  <Seitenkopf titel="Golf entdecken" text="Unverbindlich ausprobieren, ob Golf etwas für Sie ist." bild="putten" bildAlt="" bereich={{ titel: 'Golf lernen' }} />
   <section class="abschnitt">
     <div class="innen zwei-spalten">
       <Text name="golf-entdecken" />
       <div class="karte">
         <h2 class="fahne" style="font-size:1.3rem">Ihr Weg zum Golf</h2>
         <ol class="haken" style="counter-reset:x">
-          <li><strong>Golfentdeckungsreise:</strong> kostenlos ausprobieren</li>
+          <li><strong>Golfentdeckungsreise:</strong> zwei Stunden ausprobieren für 15 €</li>
           <li><strong>Platzreife-Kurs:</strong> die Grundlagen lernen, Abschluss mit Handicap 54</li>
           <li><strong>Mitglied werden:</strong> den Beitrag zahlen Sie erst nach der Platzreife</li>
         </ol>
@@ -29,6 +29,7 @@ import club from '../data/club.json';
         <h2 class="fahne" id="t-titel">Termine für Einsteiger</h2>
         <p>Die nächste Golfentdeckungsreise und die Platzreife-Kurse. Anmelden können Sie sich direkt in PC CADDIE.</p>
         <p><a class="knopf knopf--voll" href={club.pccaddie.events} rel="noopener">Zur Anmeldung</a></p>
+        <figure class="originalbild" style="max-width:22rem"><a href="/bilder/golfentdeckungsreise-2027.webp" target="_blank" rel="noopener"><img src="/bilder/golfentdeckungsreise-2027.webp" alt="Plakat Golfentdeckungsreise 2027: 15 € pro Person, Leihschläger und Golfbälle inklusive, 13 Samstage von April bis November, jeweils 11 bis 13 Uhr" loading="lazy" decoding="async" /></a><figcaption class="leise">Plakat 2027, zum Vergrößern antippen</figcaption></figure>
         <p class="leise">Fragen beantwortet der Service-Pavillon: <a href={`tel:${club.telefonLink}`}>{club.telefon}</a> oder <a href={`mailto:${club.mailService}`}>{club.mailService}</a>.</p>
       </div>
       <Termine kategorien={['einsteiger']} kompakt gruppieren={false} id="termine-einsteiger" />
