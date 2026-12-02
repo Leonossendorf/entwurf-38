@@ -6,7 +6,11 @@ import Termine from '../components/Termine.astro';
 import Symbol from '../components/Symbol.astro';
 import Kontaktformular from '../components/Kontaktformular.astro';
 import z from '../data/oeffnungszeiten.json';
+import bote from '../data/restaurantbote.json';
 import club from '../data/club.json';
+const heuteIso = new Date().toISOString().slice(0, 10);
+const schliesstage = ((z.restaurant as any).ausnahmen ?? []).filter((a: any) => a.bis >= heuteIso);
+const datum = (iso: string) => { const [j, m, t] = iso.split('-'); return `${+t}.${+m}.`; };
 ---
 <Basis titel="Restaurant Termühlen" beschreibung="Restaurant Termühlen im Clubhaus des Golfclub Euregio: Öffnungszeiten, Aktionen, Reservierung.">
   <Seitenkopf titel="Restaurant Termühlen" text="Komplett im Grünen: Restaurant, Wintergarten mit Kamin und eine große Sonnenterrasse mit Blick auf den Platz." bild="terrasse-clubhaus" bildAlt="" bereich={{ titel: 'Spielen' }} />
@@ -26,12 +30,13 @@ import club from '../data/club.json';
           <caption>Öffnungszeiten</caption>
           <tbody>{z.restaurant.tage.map((t) => <tr data-tag={t.tag}><th scope="row">{t.tag}</th><td>{t.zeit}</td></tr>)}</tbody>
         </table>
+        {schliesstage.length > 0 && <p class="leise" style="margin:.8rem 1rem 1rem"><strong>Abweichend:</strong> {schliesstage.map((a) => `${datum(a.von)}${a.bis !== a.von ? `–${datum(a.bis)}` : ''}: ${a.zeit.replace(/^heute /, '')}`).join(' · ')}</p>}
       </div>
     </div>
   </section>
   <section class="abschnitt abschnitt--weiss">
     <div class="innen zwei-spalten">
-      <div><h2 class="fahne">Der aktuelle Restaurantbote</h2><figure class="originalbild"><a href="/bilder/restaurantbote-2026-10-11.webp" target="_blank" rel="noopener"><img src="/bilder/restaurantbote-2026-10-11.webp" alt="Restaurantbote Oktober und November 2026 des Restaurants Termühlen mit allen Angeboten und Terminen" loading="lazy" decoding="async" /></a><figcaption class="leise">Zum Vergrößern antippen</figcaption></figure></div>
+      <div><h2 class="fahne">Der aktuelle Restaurantbote</h2><figure class="originalbild"><a href={bote.bild} target="_blank" rel="noopener"><img src={bote.bild} alt={bote.alt} loading="lazy" decoding="async" /></a><figcaption class="leise">Zum Vergrößern antippen</figcaption></figure></div>
       <div><h2 class="fahne">Termine im Restaurant</h2><Termine kategorien={['restaurant']} kompakt gruppieren={false} anzahl={6} id="termine-restaurant" /></div>
     </div>
   </section>

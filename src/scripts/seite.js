@@ -236,6 +236,9 @@ const tage = ['Sonntag', 'Montag', 'Dienstag', 'Mittwoch', 'Donnerstag', 'Freita
 const heute = tage[new Date(new Date().toLocaleString('en-US', { timeZone: 'Europe/Berlin' })).getDay()];
 $$('[data-heute-zeiten]').forEach((el) => {
   try {
+    const iso = new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Berlin' });
+    const a = JSON.parse(el.dataset.heuteAusnahmen || '[]').find((x) => x.von <= iso && iso <= x.bis);
+    if (a) { el.textContent = a.zeit; return; }
     const t = JSON.parse(el.dataset.heuteZeiten).find((x) => x.tag === heute);
     if (t) el.textContent = `${heute}: ${t.zeit}`;
   } catch {}

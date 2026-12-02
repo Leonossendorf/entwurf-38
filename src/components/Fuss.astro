@@ -24,7 +24,7 @@ const jahr = 2026;
       <h2>Service-Pavillon heute</h2>
       <p data-heute-zeiten={JSON.stringify(zeiten.servicePavillon.tage)}>Montag bis Freitag ab 9 Uhr</p>
       <h2 style="margin-top:1.2rem">Restaurant heute</h2>
-      <p data-heute-zeiten={JSON.stringify(zeiten.restaurant.tage)}>Dienstag bis Sonntag</p>
+      <p data-heute-zeiten={JSON.stringify(zeiten.restaurant.tage)} data-heute-ausnahmen={JSON.stringify(zeiten.restaurant.ausnahmen ?? [])}>Dienstag bis Sonntag</p>
     </div>
     <div>
       <h2>Schnell gefunden</h2>

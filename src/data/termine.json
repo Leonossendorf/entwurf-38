@@ -31,8 +31,8 @@
       "text": "40 € pro Person.",
       "link": "tel:+495922777613",
       "linktext": "Platz reservieren: 05922 777613",
-      "bild": "/bilder/restaurantbote-2026-10-11.webp",
-      "bildtitel": "Restaurantbote Oktober und November 2026"
+      "bild": "/bilder/restaurantbote-2026-12-02.webp",
+      "bildtitel": "Restaurantbote Dezember 2026 bis Februar 2027"
     },
     {
       "titel": "Frühstücksbuffet für die ganze Familie",
@@ -47,8 +47,8 @@
         "von": "2026-11-09",
         "bis": "2026-12-27"
       },
-      "bild": "/bilder/restaurantbote-2026-10-11.webp",
-      "bildtitel": "Restaurantbote Oktober und November 2026"
+      "bild": "/bilder/restaurantbote-2026-12-02.webp",
+      "bildtitel": "Restaurantbote Dezember 2026 bis Februar 2027"
     },
     {
       "titel": "Kindertraining",
@@ -83,6 +83,95 @@
         "von": "2026-11-09",
         "bis": "2026-12-17"
       }
+    },
+    {
+      "titel": "Dezember-Überraschungsmenü",
+      "kategorie": "restaurant",
+      "datum": "2026-12-01",
+      "bis": "2026-12-31",
+      "uhrzeit": "",
+      "text": "4-Gänge-Menü, 37,50 € pro Person. Am 24. und 26.12. ist das Restaurant geschlossen, der 25.12. ist ausgebucht.",
+      "link": "tel:+495922777613",
+      "linktext": "Platz reservieren: 05922 777613",
+      "bild": "/bilder/restaurantbote-2026-12-02.webp",
+      "bildtitel": "Restaurantbote Dezember 2026 bis Februar 2027"
+    },
+    {
+      "titel": "Restaurant über Weihnachten",
+      "kategorie": "restaurant",
+      "datum": "2026-12-24",
+      "bis": "2026-12-26",
+      "uhrzeit": "",
+      "text": "24.12. geschlossen, 25.12. ausgebucht, 26.12. geschlossen.",
+      "bild": "/bilder/restaurantbote-2026-12-02.webp",
+      "bildtitel": "Restaurantbote Dezember 2026 bis Februar 2027"
+    },
+    {
+      "titel": "Betriebsurlaub im Restaurant",
+      "kategorie": "restaurant",
+      "datum": "2027-01-01",
+      "bis": "2027-01-27",
+      "uhrzeit": "",
+      "text": "Das Restaurant Termühlen macht Urlaub.",
+      "bild": "/bilder/restaurantbote-2026-12-02.webp",
+      "bildtitel": "Restaurantbote Dezember 2026 bis Februar 2027"
+    },
+    {
+      "titel": "Grünkohl-Zeit",
+      "kategorie": "restaurant",
+      "datum": "2027-01-27",
+      "bis": "2027-02-28",
+      "uhrzeit": "",
+      "text": "Traditionelle Gerichte aus der Grünkohl-Küche, ab 27. Januar.",
+      "link": "tel:+495922777613",
+      "linktext": "Platz reservieren: 05922 777613",
+      "bild": "/bilder/restaurantbote-2026-12-02.webp",
+      "bildtitel": "Restaurantbote Dezember 2026 bis Februar 2027"
+    },
+    {
+      "titel": "Neujahrsempfang „Get-Together“",
+      "kategorie": "restaurant",
+      "datum": "2027-01-31",
+      "uhrzeit": "",
+      "text": "Im Restaurant Termühlen.",
+      "bild": "/bilder/restaurantbote-2026-12-02.webp",
+      "bildtitel": "Restaurantbote Dezember 2026 bis Februar 2027"
+    },
+    {
+      "titel": "Valentinstag: Überraschungsmenü für Paare",
+      "kategorie": "restaurant",
+      "datum": "2027-02-14",
+      "uhrzeit": "",
+      "text": "Ein herzliches Überraschungsmenü für Paare.",
+      "link": "tel:+495922777613",
+      "linktext": "Platz reservieren: 05922 777613",
+      "bild": "/bilder/restaurantbote-2026-12-02.webp",
+      "bildtitel": "Restaurantbote Dezember 2026 bis Februar 2027"
+    },
+    {
+      "titel": "Krimi-Dinner „Paartherapie“",
+      "kategorie": "restaurant",
+      "datum": "2027-02-26",
+      "uhrzeit": "",
+      "text": "Theater und 4-Gänge-Menü, 79,90 € pro Person. Karten seit 1. Dezember im Restaurant oder bei Eventim.",
+      "bild": "/bilder/restaurantbote-2026-12-02.webp",
+      "bildtitel": "Restaurantbote Dezember 2026 bis Februar 2027"
+    },
+    {
+      "titel": "Frühstücksbuffet für die ganze Familie",
+      "kategorie": "restaurant",
+      "uhrzeit": "09:00",
+      "ende": "12:00",
+      "text": "Immer wieder sonntags im Restaurant Termühlen.",
+      "wiederholung": {
+        "wochentage": [
+          0
+        ],
+        "von": "2027-01-31",
+        "bis": "2027-02-28"
+      },
+      "bild": "/bilder/restaurantbote-2026-12-02.webp",
+      "bildtitel": "Restaurantbote Dezember 2026 bis Februar 2027"
     }
   ]
 }

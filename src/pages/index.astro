@@ -149,7 +149,7 @@ const neues = (await getCollection('aktuelles')).sort((a, b) => b.data.datum.get
         <p class="dachzeile">Clubhaus</p>
         <h2 class="fahne" id="clubhaus-titel">Nach der Runde auf die Terrasse</h2>
         <p>Frank Termühlen und sein Team kochen im Clubhaus, mit Wintergarten, Kamin und großer Sonnenterrasse.</p>
-        <p><strong>Restaurant heute:</strong> <span data-heute-zeiten={JSON.stringify(zeiten.restaurant.tage)}>Montag Ruhetag, sonst ab 12 Uhr</span><br />
+        <p><strong>Restaurant heute:</strong> <span data-heute-zeiten={JSON.stringify(zeiten.restaurant.tage)} data-heute-ausnahmen={JSON.stringify(zeiten.restaurant.ausnahmen ?? [])}>Montag Ruhetag, sonst ab 12 Uhr</span><br />
         <strong>Service-Pavillon heute:</strong> <span data-heute-zeiten={JSON.stringify(zeiten.servicePavillon.tage)}>werktags ab 9 Uhr</span></p>
         <div class="knopfreihe">
           <a class="knopf knopf--dunkel" href="/restaurant/">Zum Restaurant</a>
