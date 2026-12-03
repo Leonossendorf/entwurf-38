@@ -69,10 +69,15 @@ function filmPruefen() {
   const ruhe = html.getAttribute('data-bewegung') === 'aus';
   const sparen = navigator.connection && navigator.connection.saveData;
   if (ruhe || filmVonHand || sparen) film.pause();
-  else film.play().catch(() => {});
+  else film.play().catch(() => {
+    // Lässt der Browser den Film nicht mit Ton starten, läuft er stumm weiter, statt stehen zu bleiben.
+    if (!film.muted) { film.muted = true; film.play().catch(() => {}); }
+  });
   filmKnoepfe();
 }
 if (film) {
+  // ?ton=an (z. B. wenn die Seite in einem Rahmen auf leonossendorf.de gezeigt wird): Film gleich mit Ton versuchen.
+  if (new URLSearchParams(location.search).get('ton') === 'an') film.muted = false;
   ['play', 'pause', 'volumechange'].forEach((e) => film.addEventListener(e, filmKnoepfe));
   $('[data-film-pause]')?.addEventListener('click', () => {
     if (film.paused) {
