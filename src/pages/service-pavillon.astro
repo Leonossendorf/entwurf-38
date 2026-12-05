@@ -50,13 +50,30 @@ import club from '../data/club.json';
     <div class="innen">
       <h2 class="fahne" id="team-titel">Das Team</h2>
       <div class="raster raster--3">
-        {p.service.map((m) => (
-          <div class="karte" style="display:grid;grid-template-columns:5rem 1fr;gap:1rem;align-items:center">
-            {m.bild ? <div class="foto foto--quadrat" style="border-radius:50%"><Bild name={m.bild} alt={`Porträt von ${m.name}`} sizes="5rem" position="50% 30%" /></div> : <div class="foto foto--quadrat" style="border-radius:50%;display:grid;place-items:center;background:var(--petrol);color:#fff;font-family:var(--schrift-titel);font-weight:800;font-size:1.4rem" aria-hidden="true">{m.name.split(' ').map((x) => x[0]).join('')}</div>}
-            <div><strong>{m.name}</strong>{m.text && <p class="leise" style="margin:.3rem 0 0">{m.text}</p>}</div>
-          </div>
+        {p.service.map((m, i) => (
+          <button type="button" class="karte team-karte" data-steckbrief={`steckbrief-${i}`} aria-haspopup="dialog">
+            {m.bild ? <div class="foto foto--quadrat team-karte__bild"><Bild name={m.bild} alt="" sizes="5rem" position="50% 30%" /></div> : <div class="foto foto--quadrat team-karte__bild team-karte__kuerzel" aria-hidden="true">{m.name.split(' ').map((x) => x[0]).join('')}</div>}
+            <span><strong>{m.name}</strong>{m.text && <span class="leise team-karte__text">{m.text}</span>}<span class="team-karte__mehr">Steckbrief ansehen</span></span>
+          </button>
         ))}
       </div>
+      {p.service.map((m, i) => (
+        <dialog class="steckbrief" id={`steckbrief-${i}`} aria-labelledby={`steckbrief-${i}-name`}>
+          <div class="steckbrief__kopf"><strong>Team Service-Pavillon</strong><button type="button" class="schliessen" data-schliessen><Symbol name="x" />Schließen</button></div>
+          <div class="steckbrief__inhalt">
+            {m.bild && <figure class="steckbrief__bild"><Bild name={m.bild} alt={`Porträt von ${m.name}`} sizes="(max-width: 700px) 92vw, 22rem" position="50% 25%" /></figure>}
+            <div class="steckbrief__text">
+              <h2 id={`steckbrief-${i}-name`}>{m.name}</h2>
+              <dl>
+                <dt>Aufgabe</dt><dd>Team Service-Pavillon: Anmeldung, Startzeiten und Shop</dd>
+                {m.text && <><dt>Ansprechpartner für</dt><dd>{m.text}</dd></>}
+                <dt>Erreichbar</dt><dd>Im Service-Pavillon zu den Öffnungszeiten, unter <a href={`tel:${club.telefonLink}`}>{club.telefon}</a> oder <a href={`mailto:${club.mailService}`}>{club.mailService}</a></dd>
+              </dl>
+              {m.name === 'Jörg Fehlhaber' && <p style="margin:1rem 0 0"><a class="knopf knopf--voll" href="#fitting">Zum Fitting</a></p>}
+            </div>
+          </div>
+        </dialog>
+      ))}
     </div>
   </section>
   <section class="abschnitt"><div class="innen innen--schmal"><Kontaktformular titel="Frage an den Service-Pavillon" vorwahl="service" /></div></section>

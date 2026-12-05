@@ -45,6 +45,8 @@ function dialog(id, oeffnen, schliessen) {
   $$('a', d).forEach((a) => a.addEventListener('click', () => d.close()));
 }
 dialog('menue', '[data-menue-oeffnen]', '[data-menue-schliessen]');
+// Steckbriefe (z. B. Team im Service-Pavillon): Karte öffnet ein Fenster mit großem Foto
+$$('dialog.steckbrief').forEach((d) => dialog(d.id, `[data-steckbrief="${d.id}"]`, '[data-schliessen]'));
 
 // --- Imagefilm auf der Startseite: läuft stumm im Hintergrund.
 // Anhalten, Ton an und „Film mit Ton ansehen“ (Vollbild von vorn, mit Bedienleiste).
