@@ -46,7 +46,7 @@
   "service": [
     { "name": "Susanne Busse", "bild": "person-busse" },
     { "name": "Daniel Lamann", "bild": "person-lamann" },
-    { "name": "Saskia", "bild": "person-saskia" },
+    { "name": "Saskia Spoolder", "bild": "person-saskia" },
     { "name": "Jörg Fehlhaber", "bild": "person-fehlhaber", "text": "Freitags für Materialfragen da, wechselt nach Absprache Schlägergriffe und bietet Fittings an." }
   ],
   "damengolf": {

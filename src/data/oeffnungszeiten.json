@@ -1,31 +1,31 @@
 {
   "servicePavillon": {
     "titel": "Service-Pavillon",
-    "hinweis": "Jeden 1. Samstag im Monat 09:00–13:00 Uhr",
+    "hinweis": "Angepasste Zeiten bis zum Beginn der neuen Saison",
     "tage": [
       {
         "tag": "Montag",
-        "zeit": "09:00–14:30 Uhr"
+        "zeit": "10:00–14:00 Uhr"
       },
       {
         "tag": "Dienstag",
-        "zeit": "09:00–16:00 Uhr"
+        "zeit": "10:00–14:00 Uhr"
       },
       {
         "tag": "Mittwoch",
-        "zeit": "09:00–17:00 Uhr"
+        "zeit": "10:00–16:00 Uhr"
       },
       {
         "tag": "Donnerstag",
-        "zeit": "09:00–12:00 Uhr"
+        "zeit": "10:00–13:00 Uhr"
       },
       {
         "tag": "Freitag",
-        "zeit": "09:00–17:00 Uhr"
+        "zeit": "10:00–16:00 Uhr"
       },
       {
         "tag": "Samstag",
-        "zeit": "nur am 1. Samstag im Monat, 09:00–13:00 Uhr"
+        "zeit": "geschlossen"
       },
       {
         "tag": "Sonntag",

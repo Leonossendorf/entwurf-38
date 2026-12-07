@@ -49,7 +49,7 @@ const wetterSymbole = { sonne: faSonne, wolkesonne: faWolkeSonne, wolke: faWolke
           <span class="tipp__zeile"><b>Driving Range:</b> <span data-ps-text="range" data-ja="geöffnet" data-nein="gesperrt">{z.range ? 'geöffnet' : 'gesperrt'}</span> <small>(jede Woche Mi 18 Uhr bis Do 9 Uhr geschlossen)</small></span>
           <span class="tipp__zeile"><b>Golf Cart:</b> <span data-ps-text="cart" data-ja="erlaubt" data-nein="nicht erlaubt">{z.cart ? 'erlaubt' : 'nicht erlaubt'}</span> · <b>Trolley:</b> <span data-ps-text="trolley" data-ja="erlaubt" data-nein="nicht erlaubt">{z.trolley ? 'erlaubt' : 'nicht erlaubt'}</span> · <b>Bag:</b> <span data-ps-text="bag" data-ja="erlaubt" data-nein="nicht erlaubt">{z.bag ? 'erlaubt' : 'nicht erlaubt'}</span></span>
           <strong class="tipp__titel">Heute geöffnet</strong>
-          <span class="tipp__zeile"><b>Service-Pavillon</b> <span data-heute-zeiten={JSON.stringify(zeiten.servicePavillon.tage)}>Mo–Fr ab 9 Uhr</span></span>
+          <span class="tipp__zeile"><b>Service-Pavillon</b> <span data-heute-zeiten={JSON.stringify(zeiten.servicePavillon.tage)}>Mo–Fr ab 10 Uhr</span></span>
           <span class="tipp__zeile"><b>Restaurant</b> <span data-heute-zeiten={JSON.stringify(zeiten.restaurant.tage)} data-heute-ausnahmen={JSON.stringify(zeiten.restaurant.ausnahmen ?? [])}>Di–So ab 12 Uhr</span></span>
           <small class="tipp__stand" data-ps-stand="Platzstatus vom {} Uhr">Platzstatus vom {status.stand} Uhr</small>
         </span>
