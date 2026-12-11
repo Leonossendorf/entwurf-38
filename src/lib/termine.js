@@ -94,8 +94,10 @@ function aufbereiten(t, quelle, link) {
   const s = zeitteile(t.start);
   const ganztags = s.stunde === 0 && s.minute === 0;
   const beschreibung = (t.beschreibung || '').split('\n').map((x) => x.trim()).filter(Boolean);
+  // PC CADDIE nennt je Termin eine eigene Seite mit „Jetzt anmelden“; dorthin verlinken statt auf die Übersicht
+  const detail = beschreibung.map((x) => x.match(/^Details zur Veranstaltung:\s*https:\/\/www\.(?:pccaddie\.net|golfcloud\.com)(\/clubs\/\S+)/i)).find(Boolean);
   // erste Zeile wiederholt meist den Titel, zweite enthält Spielform, Löcher, Spielleitung
-  const details = beschreibung.filter((x) => x !== t.titel && !/^golfclub euregio|^am hauptdiek|^48455|^tel:/i.test(x)).slice(0, 2).join(' · ');
+  const details = beschreibung.filter((x) => x !== t.titel && !/^golfclub euregio|^am hauptdiek|^48455|^tel:|^details zur veranstaltung/i.test(x)).slice(0, 2).join(' · ');
   return {
     id: `${quelle}-${t.uid || iso(s) + t.titel}`,
     titel: (t.titel || '').replace(/\s+Start\s+\d{1,2}:\d{2}\s*Uhr$/i, ''),
@@ -104,7 +106,7 @@ function aufbereiten(t, quelle, link) {
     uhrzeit: ganztags ? '' : uhr(s),
     ende: '',
     text: details.replace(/\s+-\s+/g, ' · '),
-    link,
+    link: detail ? `https://www.pccaddie.net${detail[1]}` : link,
     linktext: 'Anmelden in PC CADDIE',
     quelle: 'pccaddie',
   };
