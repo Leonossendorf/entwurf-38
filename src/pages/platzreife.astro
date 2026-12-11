@@ -6,11 +6,11 @@ import Termine from '../components/Termine.astro';
 import Kontaktformular from '../components/Kontaktformular.astro';
 import club from '../data/club.json';
 const kurse = [
-  ['1', 'Montag', '23.03.–11.05.', '18:00–19:00'], ['2', 'Montag', '01.06.–20.07.', '18:00–19:00'], ['3', 'Montag', '03.08.–21.09.', '18:00–19:00'],
-  ['4', 'Donnerstag', '26.03.–14.05.', '18:00–19:00'], ['5', 'Donnerstag', '28.05.–16.07.', '18:00–19:00'], ['6', 'Donnerstag', '30.07.–17.09.', '18:00–19:00'],
-  ['7', 'Freitag', '10.04.–29.05.', '17:00–18:30'], ['8', 'Freitag', '05.06.–24.07.', '17:00–18:30'], ['9', 'Freitag', '07.08.–25.09.', '17:00–18:30'],
-  ['10', 'Samstag', '12.02.–04.04.', '10:00–11:30'], ['11', 'Samstag', '18.04.–06.06.', '10:00–11:30'], ['12', 'Samstag', '20.06.–08.08.', '10:00–11:30'],
-  ['13', 'Samstag', '22.08.–10.10.', '10:00–11:30'], ['14', 'Samstag', '24.10.–12.12.', '10:00–11:30'],
+  ['1', 'Montag', '08.03.–26.04.', '18:00–19:30'], ['2', 'Montag', '03.05.–21.06.', '18:00–19:30'], ['3', 'Montag', '05.07.–23.08.', '18:00–19:30'], ['4', 'Montag', '06.09.–08.11.', '18:00–19:30'],
+  ['5', 'Donnerstag', '11.03.–29.04.', '18:00–19:30'], ['6', 'Donnerstag', '06.05.–24.06.', '18:00–19:30'], ['7', 'Donnerstag', '08.07.–26.08.', '18:00–19:30'], ['8', 'Donnerstag', '09.09.–11.11.', '18:00–19:30'],
+  ['9', 'Freitag', '02.04.–21.05.', '17:00–18:30'], ['10', 'Freitag', '04.06.–30.07.', '17:00–18:30'], ['11', 'Freitag', '13.08.–01.10.', '17:00–18:30'],
+  ['12', 'Samstag', '13.02.–03.04.', '10:00–11:30'], ['13', 'Samstag', '17.04.–05.06.', '10:00–11:30'], ['14', 'Samstag', '19.06.–07.08.', '10:00–11:30'],
+  ['15', 'Samstag', '21.08.–09.10.', '10:00–11:30'], ['16', 'Samstag', '23.10.–11.12.', '10:00–11:30'],
 ];
 ---
 <Basis titel="Platzreife" beschreibung="Der Platzreife-Kurs im Golfclub Euregio: Umfang, Preise und Termine.">
@@ -39,16 +39,18 @@ const kurse = [
   </section>
   <section class="abschnitt abschnitt--weiss" aria-labelledby="kurse-titel">
     <div class="innen">
-      <h2 class="fahne" id="kurse-titel">Kurse 2026</h2>
+      <h2 class="fahne" id="kurse-titel">Kurse 2027</h2>
+      <p>Anmeldung telefonisch unter <a href={`tel:${club.telefonLink}`}>{club.telefon}</a> oder über PC CADDIE.</p>
       <div class="tabelle-huelle" tabindex="0">
         <table>
-          <caption class="visuell-versteckt">Platzreife-Kurse 2026</caption>
+          <caption class="visuell-versteckt">Platzreife-Kurse 2027</caption>
           <thead><tr><th scope="col">Kurs</th><th scope="col">Wochentag</th><th scope="col">Zeitraum</th><th scope="col">Uhrzeit</th></tr></thead>
           <tbody>{kurse.map((k) => <tr><th scope="row">{k[0]}</th><td>{k[1]}</td><td>{k[2]}</td><td>{k[3]} Uhr</td></tr>)}</tbody>
         </table>
       </div>
       <div class="knopfreihe" style="margin-top:1.5rem">
         <a class="knopf knopf--voll" href={club.pccaddie.kurse} rel="noopener">In PC CADDIE anmelden</a>
+        <a class="knopf knopf--rand" href="/dateien/platzreife-kurse-2027.pdf">Kursplan 2027 als PDF</a>
         <a class="knopf knopf--rand" href="mailto:rehbock-golfschule@web.de">Frage an die Golfschule</a>
       </div>
     </div>
