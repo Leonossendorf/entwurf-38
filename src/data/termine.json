@@ -129,15 +129,6 @@
       "bildtitel": "Restaurantbote Dezember 2026 bis Februar 2027"
     },
     {
-      "titel": "Neujahrsempfang „Get-Together“",
-      "kategorie": "restaurant",
-      "datum": "2027-01-31",
-      "uhrzeit": "",
-      "text": "Im Restaurant Termühlen.",
-      "bild": "/bilder/restaurantbote-2026-12-02.webp",
-      "bildtitel": "Restaurantbote Dezember 2026 bis Februar 2027"
-    },
-    {
       "titel": "Valentinstag: Überraschungsmenü für Paare",
       "kategorie": "restaurant",
       "datum": "2027-02-14",
@@ -549,6 +540,66 @@
       "bild": "/bilder/platzreife-kurse-2027.webp",
       "bildtitel": "Platzreifekurse 2027",
       "pccaddie": "platzreife"
+    },
+    {
+      "titel": "Get-Together",
+      "kategorie": "clubleben",
+      "datum": "2027-01-31",
+      "uhrzeit": "11:00",
+      "text": "Das große Wiedersehen nach der Winterpause im Clubhaus: gemeinsam auf die neue Golfsaison 2027 anstoßen.",
+      "link": "https://www.pccaddie.net/clubs/0493312/app.php?cat=ts_calendar_event&club=537&year=2027&id=3662650&sub=detail",
+      "linktext": "Anmelden in PC CADDIE",
+      "pccaddie": "get-together",
+      "bild": "/bilder/save-the-date-2027.webp",
+      "bildtitel": "Save the Date 2027"
+    },
+    {
+      "titel": "1. Winterpokal",
+      "kategorie": "turniere",
+      "datum": "2027-02-14",
+      "uhrzeit": "11:30",
+      "text": "18 Loch, Kanonenstart. Im Startgeld ist ein warmer Imbiss enthalten.",
+      "link": "https://www.pccaddie.net/clubs/0493312/app.php?cat=ts_calendar&club=537&year=2027&id=3662653&sub=detail",
+      "linktext": "Anmelden in PC CADDIE",
+      "pccaddie": "winterpokal",
+      "bild": "/bilder/save-the-date-2027.webp",
+      "bildtitel": "Save the Date 2027"
+    },
+    {
+      "titel": "Mitgliederinformationsabend",
+      "kategorie": "clubleben",
+      "datum": "2027-02-18",
+      "uhrzeit": "19:00",
+      "text": "Rund um die neue Website, die PC-CADDIE-App, den digitalen Ausweis, die neue App des DGV und mehr.",
+      "link": "https://www.pccaddie.net/clubs/0493312/app.php?cat=ts_calendar_event&club=537&year=2027&id=3686505&sub=detail",
+      "linktext": "Anmelden in PC CADDIE",
+      "pccaddie": "mitgliederinformationsabend",
+      "bild": "/bilder/save-the-date-2027.webp",
+      "bildtitel": "Save the Date 2027"
+    },
+    {
+      "titel": "2. Winterpokal (3-Schläger-Turnier)",
+      "kategorie": "turniere",
+      "datum": "2027-02-28",
+      "uhrzeit": "11:30",
+      "text": "18 Loch, Kanonenstart. Im Startgeld ist ein warmer Imbiss enthalten.",
+      "link": "https://www.pccaddie.net/clubs/0493312/app.php?cat=ts_calendar&club=537&year=2027&id=3662656&sub=detail",
+      "linktext": "Anmelden in PC CADDIE",
+      "pccaddie": "winterpokal",
+      "bild": "/bilder/save-the-date-2027.webp",
+      "bildtitel": "Save the Date 2027"
+    },
+    {
+      "titel": "3. Winterpokal Cross Country",
+      "kategorie": "turniere",
+      "datum": "2027-03-14",
+      "uhrzeit": "11:30",
+      "text": "18 Loch, Kanonenstart. Im Startgeld ist ein warmer Imbiss enthalten.",
+      "link": "https://www.pccaddie.net/clubs/0493312/app.php?cat=ts_calendar&club=537&year=2027&id=3662662&sub=detail",
+      "linktext": "Anmelden in PC CADDIE",
+      "pccaddie": "winterpokal",
+      "bild": "/bilder/save-the-date-2027.webp",
+      "bildtitel": "Save the Date 2027"
     }
   ]
 }

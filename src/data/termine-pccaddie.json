@@ -1,8 +1,8 @@
 {
- "stand": "2026-12-11T15:29:38.556Z",
+ "stand": "2026-12-15T08:50:00.611Z",
  "termine": [
   {
-   "id": "turniere-01a265b9-62fc-7c6e-b9f2-d617e29a1de8",
+   "id": "turniere-01a278e4-f26d-7b3f-8457-f448a77a0e58",
    "titel": "Di Da Go am Vormittag",
    "kategorie": "damengolf",
    "datum": "2026-12-15",
@@ -14,7 +14,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-62fd-70c8-a260-9fa996c3f52e",
+   "id": "turniere-01a278e4-f26e-787e-a9cb-4dfa79ebbd05",
    "titel": "Herrengolf am Vormittag",
    "kategorie": "herrengolf",
    "datum": "2026-12-16",
@@ -26,7 +26,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-62fd-73e7-a260-9fa99789ddb6",
+   "id": "turniere-01a278e4-f26f-7116-bc03-3cbf86b56e0a",
    "titel": "Di Da Go am Vormittag",
    "kategorie": "damengolf",
    "datum": "2026-12-22",
@@ -38,7 +38,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-62fd-7726-a260-9fa99885b529",
+   "id": "turniere-01a278e4-f26f-78f5-bc03-3cbf86d7418f",
    "titel": "Herrengolf am Vormittag",
    "kategorie": "herrengolf",
    "datum": "2026-12-23",
@@ -50,7 +50,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-62fd-7a10-a260-9fa998fbcf85",
+   "id": "turniere-01a278e4-f270-7087-8666-052e0979404a",
    "titel": "Di Da Go am Vormittag",
    "kategorie": "damengolf",
    "datum": "2026-12-29",
@@ -62,7 +62,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-62fd-7cf5-a260-9fa999415b0b",
+   "id": "turniere-01a278e4-f270-77ae-8666-052e09f96cce",
    "titel": "Herrengolf am Vormittag",
    "kategorie": "herrengolf",
    "datum": "2026-12-30",
@@ -74,7 +74,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-62fd-7fca-a260-9fa9997008e7",
+   "id": "turniere-01a278e4-f270-7ecc-8666-052e0a628b0a",
    "titel": "Di Da Go am Vormittag",
    "kategorie": "damengolf",
    "datum": "2027-01-05",
@@ -86,7 +86,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-62fe-72a3-97c6-4ba035ef9069",
+   "id": "turniere-01a278e4-f271-75b2-b799-1c5766409379",
    "titel": "Herrengolf am Vormittag",
    "kategorie": "herrengolf",
    "datum": "2027-01-06",
@@ -98,7 +98,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-62fe-7589-97c6-4ba036380c52",
+   "id": "turniere-01a278e4-f271-7cb0-b799-1c5766b2771f",
    "titel": "Di Da Go am Vormittag",
    "kategorie": "damengolf",
    "datum": "2027-01-12",
@@ -110,7 +110,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-62fe-785a-97c6-4ba03671407b",
+   "id": "turniere-01a278e4-f272-7381-979e-4b2c0716d66e",
    "titel": "Herrengolf am Vormittag",
    "kategorie": "herrengolf",
    "datum": "2027-01-13",
@@ -122,7 +122,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-62fe-7b68-97c6-4ba0370840ca",
+   "id": "turniere-01a278e4-f272-7a6e-979e-4b2c071c02f8",
    "titel": "Di Da Go am Vormittag",
    "kategorie": "damengolf",
    "datum": "2027-01-19",
@@ -134,7 +134,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-62fe-7e4d-97c6-4ba037d5ccb0",
+   "id": "turniere-01a278e4-f273-7137-8696-8f67cd0922e0",
    "titel": "Herrengolf am Vormittag",
    "kategorie": "herrengolf",
    "datum": "2027-01-20",
@@ -146,7 +146,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-62ff-7126-a146-f44e5ec9d720",
+   "id": "turniere-01a278e4-f273-786a-8696-8f67cde67da3",
    "titel": "Di Da Go am Vormittag",
    "kategorie": "damengolf",
    "datum": "2027-01-26",
@@ -158,7 +158,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-62ff-740c-a146-f44e5f8cbda8",
+   "id": "turniere-01a278e4-f273-7f47-8696-8f67ce7ea215",
    "titel": "Herrengolf am Vormittag",
    "kategorie": "herrengolf",
    "datum": "2027-01-27",
@@ -170,7 +170,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-62ff-76e5-a146-f44e602748b6",
+   "id": "turniere-01a278e4-f274-757c-8072-db19781f99e7",
    "titel": "Di Da Go am Vormittag",
    "kategorie": "damengolf",
    "datum": "2027-02-02",
@@ -182,7 +182,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-62ff-79b6-a146-f44e60874acf",
+   "id": "turniere-01a278e4-f274-7bdf-8072-db19782f72ea",
    "titel": "Herrengolf am Vormittag",
    "kategorie": "herrengolf",
    "datum": "2027-02-03",
@@ -194,7 +194,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-62ff-7c8f-a146-f44e60a0b89d",
+   "id": "turniere-01a278e4-f275-7224-acea-722c054a5bad",
    "titel": "Di Da Go am Vormittag",
    "kategorie": "damengolf",
    "datum": "2027-02-09",
@@ -206,7 +206,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-62ff-7f64-a146-f44e616c38b5",
+   "id": "turniere-01a278e4-f275-788f-acea-722c05b62781",
    "titel": "Herrengolf am Vormittag",
    "kategorie": "herrengolf",
    "datum": "2027-02-10",
@@ -218,7 +218,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-6300-724d-8ab1-07d8b476dd17",
+   "id": "turniere-01a278e4-f275-7ecc-acea-722c06ab4a54",
    "titel": "1. Winterpokal 2027",
    "kategorie": "turniere",
    "datum": "2027-02-14",
@@ -230,7 +230,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-6300-7533-8ab1-07d8b4a28ed4",
+   "id": "turniere-01a278e4-f276-750e-8187-6a40b6fb394f",
    "titel": "Di Da Go am Vormittag",
    "kategorie": "damengolf",
    "datum": "2027-02-16",
@@ -242,7 +242,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-6300-7808-8ab1-07d8b54a7ec1",
+   "id": "turniere-01a278e4-f276-7be7-8187-6a40b6fbf1cf",
    "titel": "Herrengolf am Vormittag",
    "kategorie": "herrengolf",
    "datum": "2027-02-17",
@@ -254,7 +254,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-6300-7ad9-8ab1-07d8b5a8ee54",
+   "id": "turniere-01a278e4-f277-7249-825c-dfe527674bb0",
    "titel": "Di Da Go am Vormittag",
    "kategorie": "damengolf",
    "datum": "2027-02-23",
@@ -266,7 +266,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-6300-7dae-8ab1-07d8b665d17b",
+   "id": "turniere-01a278e4-f277-7a7a-825c-dfe5284083dc",
    "titel": "Herrengolf am Vormittag",
    "kategorie": "herrengolf",
    "datum": "2027-02-24",
@@ -278,7 +278,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-6301-7087-afb9-43f22778f5e1",
+   "id": "turniere-01a278e4-f278-709f-9538-2f474425d017",
    "titel": "2. Winterpokal 2026 (nur 3 Schläger)",
    "kategorie": "turniere",
    "datum": "2027-02-28",
@@ -290,7 +290,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-6301-7364-afb9-43f2281e9fca",
+   "id": "turniere-01a278e4-f278-767e-9538-2f4744314fd5",
    "titel": "Di Da Go am Vormittag",
    "kategorie": "damengolf",
    "datum": "2027-03-02",
@@ -302,7 +302,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-6301-7639-afb9-43f229135f84",
+   "id": "turniere-01a278e4-f278-7c5a-9538-2f4744bc3f27",
    "titel": "Herrengolf am Vormittag",
    "kategorie": "herrengolf",
    "datum": "2027-03-03",
@@ -314,7 +314,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-6301-790a-afb9-43f22945194f",
+   "id": "turniere-01a278e4-f279-71eb-a831-cae1eed599e3",
    "titel": "Di Da Go am Vormittag",
    "kategorie": "damengolf",
    "datum": "2027-03-09",
@@ -326,7 +326,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-6301-7bdb-afb9-43f22958087b",
+   "id": "turniere-01a278e4-f279-7795-a831-cae1ef5b4cd3",
    "titel": "Herrengolf am Vormittag",
    "kategorie": "herrengolf",
    "datum": "2027-03-10",
@@ -338,7 +338,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-6301-7ed4-afb9-43f22a471a3b",
+   "id": "turniere-01a278e4-f279-7d1e-a831-cae1f024551a",
    "titel": "3. Winterpokal 2026-Cross Country (K)",
    "kategorie": "turniere",
    "datum": "2027-03-14",
@@ -350,7 +350,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-6302-71a9-84ea-0f3d9f3baffe",
+   "id": "turniere-01a278e4-f27a-72a3-90fd-ca9ae1bb9823",
    "titel": "Di Da Go am Vormittag",
    "kategorie": "damengolf",
    "datum": "2027-03-16",
@@ -362,7 +362,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-6302-7487-84ea-0f3da0372e5c",
+   "id": "turniere-01a278e4-f27a-7849-90fd-ca9ae2295be1",
    "titel": "Herrengolf am Vormittag",
    "kategorie": "herrengolf",
    "datum": "2027-03-17",
@@ -374,7 +374,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-6302-775c-84ea-0f3da0f9fa13",
+   "id": "turniere-01a278e4-f27a-7dca-90fd-ca9ae23cd3c2",
    "titel": "Starterturnier 2027",
    "kategorie": "turniere",
    "datum": "2027-03-21",
@@ -386,7 +386,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-6302-7a51-84ea-0f3da1de56f4",
+   "id": "turniere-01a278e4-f27b-7358-ac8d-3da3248ed770",
    "titel": "Di Da Go am Vormittag",
    "kategorie": "damengolf",
    "datum": "2027-03-23",
@@ -398,7 +398,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-6302-7d2f-84ea-0f3da25d10bc",
+   "id": "turniere-01a278e4-f27b-793f-ac8d-3da325180258",
    "titel": "Herrengolf am Vormittag",
    "kategorie": "herrengolf",
    "datum": "2027-03-24",
@@ -410,7 +410,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-6303-7008-b729-b23d582cc253",
+   "id": "turniere-01a278e4-f27b-7ec4-ac8d-3da3255806f9",
    "titel": "Ostermontag-Turnier (K)",
    "kategorie": "turniere",
    "datum": "2027-03-29",
@@ -422,7 +422,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-6303-72ed-b729-b23d58b35e70",
+   "id": "turniere-01a278e4-f27c-740c-9162-c5e14f73f9f4",
    "titel": "Di Da Go am Vormittag",
    "kategorie": "damengolf",
    "datum": "2027-03-30",
@@ -434,7 +434,19 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-6303-75a1-b729-b23d596d4082",
+   "id": "turniere-01a278e4-f27c-7958-9162-c5e1502b75d7",
+   "titel": "Herrengolf am Vormittag",
+   "kategorie": "herrengolf",
+   "datum": "2027-03-31",
+   "uhrzeit": "11:00",
+   "ende": "",
+   "text": "Einzel Stableford · T1+T10, 11:00 Uhr · Der Veranstaltungsort kann von der angegebenen Adresse abweichen.",
+   "link": "https://www.pccaddie.net/clubs/0493312/app.php?cat=ts_calendar&club=537&year=2027&id=3662725&sub=detail",
+   "linktext": "Anmelden in PC CADDIE",
+   "quelle": "pccaddie"
+  },
+  {
+   "id": "turniere-01a278e4-f27c-7e31-9162-c5e1505c1f22",
    "titel": "Anmeldung Captains Becher 2027",
    "kategorie": "turniere",
    "datum": "2027-04-01",
@@ -446,7 +458,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-6303-7835-b729-b23d5a6d29b7",
+   "id": "turniere-01a278e4-f27d-732b-bbca-0db974bc216c",
    "titel": "Anmeldung Rosenpokal 2027",
    "kategorie": "turniere",
    "datum": "2027-04-01",
@@ -458,7 +470,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-6303-7ac8-b729-b23d5b1a9775",
+   "id": "turniere-01a278e4-f27d-77f7-bbca-0db974ff590c",
    "titel": "Anmeldung Team Cup 2027 - Bitte als Team anmelden",
    "kategorie": "turniere",
    "datum": "2027-04-01",
@@ -470,19 +482,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-6303-7db2-b729-b23d5bf0d91a",
-   "titel": "Herrengolf am Vormittag",
-   "kategorie": "herrengolf",
-   "datum": "2027-04-01",
-   "uhrzeit": "11:00",
-   "ende": "",
-   "text": "Einzel Stableford · T1+T10, 11:00 Uhr · Der Veranstaltungsort kann von der angegebenen Adresse abweichen.",
-   "link": "https://www.pccaddie.net/clubs/0493312/app.php?cat=ts_calendar&club=537&year=2027&id=3662725&sub=detail",
-   "linktext": "Anmelden in PC CADDIE",
-   "quelle": "pccaddie"
-  },
-  {
-   "id": "turniere-01a265b9-6304-7083-807f-dc3ff00229ec",
+   "id": "turniere-01a278e4-f27d-7d12-bbca-0db975f581dc",
    "titel": "DiDaGo am Nachmittag-Saisoneröffnung\n\"Hallo wieder da!\" Loch 1-9",
    "kategorie": "damengolf",
    "datum": "2027-04-06",
@@ -494,7 +494,31 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-6304-7360-807f-dc3ff0fe9ca6",
+   "id": "turniere-01a278e4-f27e-7214-b3e6-865a31776593",
+   "titel": "Herrengolf am Vormittag Saisoneröffnung \nKanonenstart",
+   "kategorie": "herrengolf",
+   "datum": "2027-04-07",
+   "uhrzeit": "10:30",
+   "ende": "",
+   "text": "Herrengolf am Vormittag Saisoneröffnung · Kanonenstart",
+   "link": "https://www.pccaddie.net/clubs/0493312/app.php?cat=ts_calendar&club=537&year=2027&id=3697370&sub=detail",
+   "linktext": "Anmelden in PC CADDIE",
+   "quelle": "pccaddie"
+  },
+  {
+   "id": "turniere-01a278e4-f27e-7726-b3e6-865a32645c00",
+   "titel": "Amigo-Eröffnungsturnier\nKanonenstart (1-9)",
+   "kategorie": "herrengolf",
+   "datum": "2027-04-09",
+   "uhrzeit": "16:00",
+   "ende": "",
+   "text": "Amigo-Eröffnungsturnier · Kanonenstart (1-9)",
+   "link": "https://www.pccaddie.net/clubs/0493312/app.php?cat=ts_calendar&club=537&year=2027&id=3697361&sub=detail",
+   "linktext": "Anmelden in PC CADDIE",
+   "quelle": "pccaddie"
+  },
+  {
+   "id": "turniere-01a278e4-f27e-7c28-b3e6-865a331c90bb",
    "titel": "Saisoneröffnung 2027*",
    "kategorie": "turniere",
    "datum": "2027-04-11",
@@ -506,7 +530,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-6304-7628-807f-dc3ff1646b68",
+   "id": "turniere-01a278e4-f27f-712b-9699-eb953fef2941",
    "titel": "DiDaGo am Nachmittag \"Starter Turnier\" 1-9",
    "kategorie": "damengolf",
    "datum": "2027-04-13",
@@ -518,7 +542,19 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-6304-78ed-807f-dc3ff192cdf1",
+   "id": "turniere-01a278e4-f27f-7656-9699-eb954035ecee",
+   "titel": "Herrengolf am Vormittag",
+   "kategorie": "herrengolf",
+   "datum": "2027-04-14",
+   "uhrzeit": "10:00",
+   "ende": "",
+   "text": "Einzel · Stableford · 18 Löcher · T1+T10, 10:00 Uhr · Der Veranstaltungsort kann von der angegebenen Adresse abweichen.",
+   "link": "https://www.pccaddie.net/clubs/0493312/app.php?cat=ts_calendar&club=537&year=2027&id=3697373&sub=detail",
+   "linktext": "Anmelden in PC CADDIE",
+   "quelle": "pccaddie"
+  },
+  {
+   "id": "turniere-01a278e4-f27f-7bba-9699-eb9541112272",
    "titel": "After Work-Turnier Loch 1-9",
    "kategorie": "turniere",
    "datum": "2027-04-16",
@@ -530,7 +566,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-6304-7bce-807f-dc3ff1c1a764",
+   "id": "turniere-01a278e4-f280-70dd-add6-57c0342ea1ca",
    "titel": "Rabbit - Turnier",
    "kategorie": "einsteiger",
    "datum": "2027-04-17",
@@ -542,7 +578,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-6304-7e8f-807f-dc3ff23683f0",
+   "id": "turniere-01a278e4-f280-75ae-add6-57c0348f4a3b",
    "titel": "DiDaGo am Nachmittag Loch 10-18",
    "kategorie": "damengolf",
    "datum": "2027-04-20",
@@ -554,7 +590,19 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-6305-71b6-979b-6bbc52b4f6aa",
+   "id": "turniere-01a278e4-f280-7a97-add6-57c034fa1553",
+   "titel": "Amigo Loch 10-18",
+   "kategorie": "herrengolf",
+   "datum": "2027-04-21",
+   "uhrzeit": "16:00",
+   "ende": "",
+   "text": "Einzel · Stableford · 9 Löcher · Tee 10, 16:00 Uhr · Herrengolf Nachmittags · Der Veranstaltungsort kann von der angegebenen Adresse abweichen.",
+   "link": "https://www.pccaddie.net/clubs/0493312/app.php?cat=ts_calendar&club=537&year=2027&id=3697364&sub=detail",
+   "linktext": "Anmelden in PC CADDIE",
+   "quelle": "pccaddie"
+  },
+  {
+   "id": "turniere-01a278e4-f280-7f60-add6-57c0351536e3",
    "titel": "Monatspokal April 2027*",
    "kategorie": "turniere",
    "datum": "2027-04-25",
@@ -566,7 +614,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-6305-74b4-979b-6bbc534e207a",
+   "id": "turniere-01a278e4-f281-7424-b27a-513451f1dcfb",
    "titel": "DiDaGo am Nachmittag - 18-Loch",
    "kategorie": "damengolf",
    "datum": "2027-04-27",
@@ -578,7 +626,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-6305-777c-979b-6bbc5391fec1",
+   "id": "turniere-01a278e4-f281-78f1-b27a-513451fa2ca8",
    "titel": "DiDaGo am Nachmittag Loch 1-9",
    "kategorie": "damengolf",
    "datum": "2027-04-27",
@@ -590,7 +638,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-6305-7a45-979b-6bbc548730c6",
+   "id": "turniere-01a278e4-f281-7da5-b27a-5134529c87fc",
    "titel": "DiDaGo am Nachmittag Loch 10-18",
    "kategorie": "damengolf",
    "datum": "2027-05-04",
@@ -602,7 +650,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-6305-7d0e-979b-6bbc54964f4f",
+   "id": "turniere-01a278e4-f282-7256-9c38-69e080ffe09d",
    "titel": "After Work-Turnier Loch 10-18",
    "kategorie": "turniere",
    "datum": "2027-05-07",
@@ -614,7 +662,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-6305-7fdb-979b-6bbc552680f2",
+   "id": "turniere-01a278e4-f282-7722-9c38-69e081078408",
    "titel": "DiDaGo am Nachmittag - 18-Loch",
    "kategorie": "damengolf",
    "datum": "2027-05-11",
@@ -626,7 +674,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-6306-72ac-9620-7005ca9d29ce",
+   "id": "turniere-01a278e4-f282-7bdb-9c38-69e08127ac09",
    "titel": "DiDaGo am Nachmittag Loch 1-9",
    "kategorie": "damengolf",
    "datum": "2027-05-11",
@@ -638,7 +686,19 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-6306-7589-9620-7005cb661c93",
+   "id": "turniere-01a278e4-f283-7087-bc90-989a714f4d2e",
+   "titel": "Amigo Loch 1-9",
+   "kategorie": "herrengolf",
+   "datum": "2027-05-12",
+   "uhrzeit": "16:00",
+   "ende": "",
+   "text": "Einzel · Stableford · 9 Löcher · Tee 1, 16:00 Uhr · Herrengolf Nachmittags · Der Veranstaltungsort kann von der angegebenen Adresse abweichen.",
+   "link": "https://www.pccaddie.net/clubs/0493312/app.php?cat=ts_calendar&club=537&year=2027&id=3697367&sub=detail",
+   "linktext": "Anmelden in PC CADDIE",
+   "quelle": "pccaddie"
+  },
+  {
+   "id": "turniere-01a278e4-f283-7547-bc90-989a723b9beb",
    "titel": "DiDaGo am Nachmittag Spezial \nLoch 10-18",
    "kategorie": "damengolf",
    "datum": "2027-05-18",
@@ -650,7 +710,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-6306-786e-9620-7005cba476ee",
+   "id": "turniere-01a278e4-f283-7a45-bc90-989a731d56d6",
    "titel": "After Work-Turnier Loch 1-9",
    "kategorie": "turniere",
    "datum": "2027-05-21",
@@ -662,7 +722,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-6306-7c10-9620-7005cc74add8",
+   "id": "turniere-01a278e4-f283-7f47-bc90-989a73d9c74d",
    "titel": "Rabbit - Turnier",
    "kategorie": "einsteiger",
    "datum": "2027-05-22",
@@ -674,7 +734,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-6306-7f85-9620-7005cd287d01",
+   "id": "turniere-01a278e4-f284-73ce-a9c8-1f1fecf45b3f",
    "titel": "Monatspokal Mai 2027*",
    "kategorie": "turniere",
    "datum": "2027-05-23",
@@ -686,7 +746,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-6307-727e-b477-bf0f8ec69884",
+   "id": "turniere-01a278e4-f284-7866-a9c8-1f1fed21569e",
    "titel": "DiDaGo am Nachmittag - 18-Loch",
    "kategorie": "damengolf",
    "datum": "2027-05-25",
@@ -698,7 +758,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-6307-7568-b477-bf0f8f4817e8",
+   "id": "turniere-01a278e4-f284-7ccc-a9c8-1f1fedfa44c8",
    "titel": "DiDaGo am Nachmittag Loch 1-9",
    "kategorie": "damengolf",
    "datum": "2027-05-25",
@@ -710,7 +770,19 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-6307-7841-b477-bf0f8f68f2cc",
+   "id": "turniere-01a278e4-f285-7158-a31e-f0595c1cf2a2",
+   "titel": "Amigo Loch 10-18",
+   "kategorie": "herrengolf",
+   "datum": "2027-05-26",
+   "uhrzeit": "16:00",
+   "ende": "",
+   "text": "Einzel · Stableford · 9 Löcher · Tee 10, 16:00 Uhr · Herrengolf Nachmittags · Der Veranstaltungsort kann von der angegebenen Adresse abweichen.",
+   "link": "https://www.pccaddie.net/clubs/0493312/app.php?cat=ts_calendar&club=537&year=2027&id=3699482&sub=detail",
+   "linktext": "Anmelden in PC CADDIE",
+   "quelle": "pccaddie"
+  },
+  {
+   "id": "turniere-01a278e4-f285-7624-a31e-f0595c8fc83e",
    "titel": "DiDaGo am Nachmittag Loch 10-18",
    "kategorie": "damengolf",
    "datum": "2027-06-01",
@@ -722,7 +794,19 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-6307-7b37-b477-bf0f8fcf67d4",
+   "id": "turniere-01a278e4-f285-7add-a31e-f0595d6d37fd",
+   "titel": "Amigo Loch 1-9",
+   "kategorie": "herrengolf",
+   "datum": "2027-06-02",
+   "uhrzeit": "16:00",
+   "ende": "",
+   "text": "Einzel · Stableford · 9 Löcher · Tee 1, 16:00 Uhr · Herrengolf Nachmittags · Der Veranstaltungsort kann von der angegebenen Adresse abweichen.",
+   "link": "https://www.pccaddie.net/clubs/0493312/app.php?cat=ts_calendar&club=537&year=2027&id=3699485&sub=detail",
+   "linktext": "Anmelden in PC CADDIE",
+   "quelle": "pccaddie"
+  },
+  {
+   "id": "turniere-01a278e4-f285-7f64-a31e-f0595e25ef7f",
    "titel": "Generationen-Turnier (K)",
    "kategorie": "turniere",
    "datum": "2027-06-05",
@@ -734,7 +818,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-6307-7e04-b477-bf0f906a4c78",
+   "id": "turniere-01a278e4-f286-7410-b4b0-b6d26a8d680e",
    "titel": "DiDaGo am Nachmittag - 18-Loch",
    "kategorie": "damengolf",
    "datum": "2027-06-08",
@@ -746,7 +830,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-6308-70c8-8817-99d435a92052",
+   "id": "turniere-01a278e4-f286-789f-b4b0-b6d26ae94d56",
    "titel": "DiDaGo am Nachmittag Loch 1-9",
    "kategorie": "damengolf",
    "datum": "2027-06-08",
@@ -758,7 +842,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-6308-73a1-8817-99d435ac031c",
+   "id": "turniere-01a278e4-f286-7d16-b4b0-b6d26b06cab2",
    "titel": "After Work-Turnier Loch 10-18",
    "kategorie": "turniere",
    "datum": "2027-06-11",
@@ -770,7 +854,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-6308-7672-8817-99d435c43247",
+   "id": "turniere-01a278e4-f287-7195-89f7-d5793a6b2bd8",
    "titel": "13. BIANCA FASHION LADY CUP-18 Loch",
    "kategorie": "turniere",
    "datum": "2027-06-12",
@@ -782,7 +866,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-6308-794b-8817-99d4369ef077",
+   "id": "turniere-01a278e4-f287-7628-89f7-d5793a9cdd3f",
    "titel": "Monatspokal Juni 2027*",
    "kategorie": "turniere",
    "datum": "2027-06-13",
@@ -794,7 +878,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-6308-7c14-8817-99d43714ae06",
+   "id": "turniere-01a278e4-f287-7b3f-89f7-d5793b2459b2",
    "titel": "DiDaGo am Nachmittag Spezial \nLoch 10-18",
    "kategorie": "damengolf",
    "datum": "2027-06-15",
@@ -806,7 +890,19 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-6308-7edd-8817-99d437d0491b",
+   "id": "turniere-01a278e4-f287-7ffb-89f7-d5793b602180",
+   "titel": "Die Amigos laden ein! (K)\nJeder ist willkommen!",
+   "kategorie": "herrengolf",
+   "datum": "2027-06-16",
+   "uhrzeit": "16:00",
+   "ende": "",
+   "text": "Die Amigos laden ein! (K) · Jeder ist willkommen!",
+   "link": "https://www.pccaddie.net/clubs/0493312/app.php?cat=ts_calendar&club=537&year=2027&id=3699488&sub=detail",
+   "linktext": "Anmelden in PC CADDIE",
+   "quelle": "pccaddie"
+  },
+  {
+   "id": "turniere-01a278e4-f288-743d-9d10-faca32123efa",
    "titel": "DiDaGo am Nachmittag - 18-Loch",
    "kategorie": "damengolf",
    "datum": "2027-06-22",
@@ -818,7 +914,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-6309-71a1-bac5-4f02212bedf5",
+   "id": "turniere-01a278e4-f288-788f-9d10-faca32fb592d",
    "titel": "DiDaGo am Nachmittag Loch 1-9",
    "kategorie": "damengolf",
    "datum": "2027-06-22",
@@ -830,7 +926,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-6309-747e-bac5-4f0221abfc8e",
+   "id": "turniere-01a278e4-f288-7ce9-9d10-faca33631738",
    "titel": "After Work Turnier 18 Loch",
    "kategorie": "turniere",
    "datum": "2027-06-25",
@@ -842,7 +938,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-6309-774b-bac5-4f02222470b6",
+   "id": "turniere-01a278e4-f289-7137-9fd7-fb3183d001cf",
    "titel": "Rabbit - Turnier",
    "kategorie": "einsteiger",
    "datum": "2027-06-26",
@@ -854,7 +950,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-6309-7a2d-bac5-4f022266293a",
+   "id": "turniere-01a278e4-f289-7589-9fd7-fb3184915901",
    "titel": "DiDaGo Nachmittags Spezial \"Birdie & Newcomerin\"\nLoch 10-18",
    "kategorie": "damengolf",
    "datum": "2027-06-29",
@@ -866,7 +962,19 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-6309-7cfd-bac5-4f02233d77cc",
+   "id": "turniere-01a278e4-f289-79c6-9fd7-fb3184c6b59f",
+   "titel": "Amigo Loch 10-18",
+   "kategorie": "herrengolf",
+   "datum": "2027-06-30",
+   "uhrzeit": "16:00",
+   "ende": "",
+   "text": "Einzel · Stableford · 9 Löcher · Tee 1, 16:00 Uhr · Herrengolf Nachmittags · Der Veranstaltungsort kann von der angegebenen Adresse abweichen.",
+   "link": "https://www.pccaddie.net/clubs/0493312/app.php?cat=ts_calendar&club=537&year=2027&id=3699491&sub=detail",
+   "linktext": "Anmelden in PC CADDIE",
+   "quelle": "pccaddie"
+  },
+  {
+   "id": "turniere-01a278e4-f289-7e00-9fd7-fb31856a61e2",
    "titel": "DiDaGo am Nachmittag - 18-Loch",
    "kategorie": "damengolf",
    "datum": "2027-07-06",
@@ -878,7 +986,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-6309-7fbe-bac5-4f02240f8410",
+   "id": "turniere-01a278e4-f28a-7231-8798-611d52df2990",
    "titel": "DiDaGo am Nachmittag Loch 1-9",
    "kategorie": "damengolf",
    "datum": "2027-07-06",
@@ -890,7 +998,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-630a-7283-b156-643a62094ba2",
+   "id": "turniere-01a278e4-f28a-7683-8798-611d539e47a6",
    "titel": "After Work Turnier 18 Loch",
    "kategorie": "turniere",
    "datum": "2027-07-09",
@@ -902,7 +1010,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-630a-754f-b156-643a623354b5",
+   "id": "turniere-01a278e4-f28a-7abc-8798-611d545809df",
    "titel": "DiDaGo am Nachmittag Loch 10-18",
    "kategorie": "damengolf",
    "datum": "2027-07-13",
@@ -914,7 +1022,19 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-630a-7820-b156-643a6252f29a",
+   "id": "turniere-01a278e4-f28a-7ef5-8798-611d55272801",
+   "titel": "Amigo Loch 1-9",
+   "kategorie": "herrengolf",
+   "datum": "2027-07-14",
+   "uhrzeit": "16:00",
+   "ende": "",
+   "text": "Einzel · Stableford · 9 Löcher · Tee 10, 16:00 Uhr · Herrengolf Nachmittags · Der Veranstaltungsort kann von der angegebenen Adresse abweichen.",
+   "link": "https://www.pccaddie.net/clubs/0493312/app.php?cat=ts_calendar&club=537&year=2027&id=3699494&sub=detail",
+   "linktext": "Anmelden in PC CADDIE",
+   "quelle": "pccaddie"
+  },
+  {
+   "id": "turniere-01a278e4-f28b-7347-a05e-896a6ab4bb26",
    "titel": "Rabbit - Turnier",
    "kategorie": "einsteiger",
    "datum": "2027-07-17",
@@ -926,7 +1046,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-630a-7b4b-b156-643a62820229",
+   "id": "turniere-01a278e4-f28b-7808-a05e-896a6b6f71e4",
    "titel": "DiDaGo am Nachmittag - 18-Loch \"Spezial\"",
    "kategorie": "damengolf",
    "datum": "2027-07-20",
@@ -938,7 +1058,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-630a-7e2d-b156-643a628a9524",
+   "id": "turniere-01a278e4-f28b-7c7a-a05e-896a6c2e2184",
    "titel": "DiDaGo am Nachmittag Loch 1-9 \"Spezial\"",
    "kategorie": "damengolf",
    "datum": "2027-07-20",
@@ -950,7 +1070,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-630b-710e-9fbc-2f29b9c7564f",
+   "id": "turniere-01a278e4-f28c-70f9-878c-223ddca749ca",
    "titel": "After Work-Turnier Loch 1-9",
    "kategorie": "turniere",
    "datum": "2027-07-23",
@@ -962,7 +1082,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-630b-73eb-9fbc-2f29ba2d4d55",
+   "id": "turniere-01a278e4-f28c-7526-878c-223ddcd72614",
    "titel": "Monatspokal Juli 2027*",
    "kategorie": "turniere",
    "datum": "2027-07-25",
@@ -974,7 +1094,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-630b-76b8-9fbc-2f29ba85fb05",
+   "id": "turniere-01a278e4-f28c-793b-878c-223ddd5bc84a",
    "titel": "DiDaGo am Nachmittag Loch 10-18",
    "kategorie": "damengolf",
    "datum": "2027-07-27",
@@ -986,7 +1106,19 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-630b-7989-9fbc-2f29bb1d8a00",
+   "id": "turniere-01a278e4-f28c-7d43-878c-223dddad63d3",
+   "titel": "Amigo Loch 10-18",
+   "kategorie": "herrengolf",
+   "datum": "2027-07-28",
+   "uhrzeit": "16:00",
+   "ende": "",
+   "text": "Einzel · Stableford · 9 Löcher · Tee 10, 16:00 Uhr · Herrengolf Nachmittags · Der Veranstaltungsort kann von der angegebenen Adresse abweichen.",
+   "link": "https://www.pccaddie.net/clubs/0493312/app.php?cat=ts_calendar&club=537&year=2027&id=3699497&sub=detail",
+   "linktext": "Anmelden in PC CADDIE",
+   "quelle": "pccaddie"
+  },
+  {
+   "id": "turniere-01a278e4-f28d-714b-83be-5fdd821f3e5f",
    "titel": "DiDaGo am Nachmittag - 18-Loch",
    "kategorie": "damengolf",
    "datum": "2027-08-03",
@@ -998,7 +1130,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-630b-7c66-9fbc-2f29bb5a2af9",
+   "id": "turniere-01a278e4-f28d-7564-83be-5fdd82fbcb12",
    "titel": "DiDaGo am Nachmittag Loch 1-9",
    "kategorie": "damengolf",
    "datum": "2027-08-03",
@@ -1010,7 +1142,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-630b-7f2b-9fbc-2f29bbb977f5",
+   "id": "turniere-01a278e4-f28d-7964-83be-5fdd83f3abba",
    "titel": "After Work Turnier 18 Loch",
    "kategorie": "turniere",
    "datum": "2027-08-06",
@@ -1022,7 +1154,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-630c-71f7-b3ae-4b5991bf497b",
+   "id": "turniere-01a278e4-f28d-7d4f-83be-5fdd846ddda4",
    "titel": "DiDaGo am Nachmittag Loch 10-18",
    "kategorie": "damengolf",
    "datum": "2027-08-10",
@@ -1034,7 +1166,19 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-630c-74e1-b3ae-4b5992405085",
+   "id": "turniere-01a278e4-f28e-7185-9613-b7bc62b3f7be",
+   "titel": "Amigo Loch 1-9",
+   "kategorie": "herrengolf",
+   "datum": "2027-08-11",
+   "uhrzeit": "16:00",
+   "ende": "",
+   "text": "Einzel · Stableford · 9 Löcher · Tee 1, 16:00 Uhr · Herrengolf Nachmittags · Der Veranstaltungsort kann von der angegebenen Adresse abweichen.",
+   "link": "https://www.pccaddie.net/clubs/0493312/app.php?cat=ts_calendar&club=537&year=2027&id=3699500&sub=detail",
+   "linktext": "Anmelden in PC CADDIE",
+   "quelle": "pccaddie"
+  },
+  {
+   "id": "turniere-01a278e4-f28e-75a5-9613-b7bc62ea0409",
    "titel": "Monatspokal August 2027*",
    "kategorie": "turniere",
    "datum": "2027-08-15",
@@ -1046,7 +1190,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-630c-77be-b3ae-4b5992a48d92",
+   "id": "turniere-01a278e4-f28e-79a9-9613-b7bc63c54800",
    "titel": "DiDaGo am Nachmittag - 18-Loch \"Spezial\"",
    "kategorie": "damengolf",
    "datum": "2027-08-17",
@@ -1058,7 +1202,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-630c-7a8b-b3ae-4b5993228a18",
+   "id": "turniere-01a278e4-f28e-7da9-9613-b7bc63e7d733",
    "titel": "DiDaGo am Nachmittag Loch 1-9 \"Spezial\"",
    "kategorie": "damengolf",
    "datum": "2027-08-17",
@@ -1070,7 +1214,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-630c-7d53-b3ae-4b5994122e99",
+   "id": "turniere-01a278e4-f28f-71a5-af69-32e82bc76b47",
    "titel": "After Work-Turnier Loch 1-9",
    "kategorie": "turniere",
    "datum": "2027-08-20",
@@ -1082,7 +1226,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-630d-7028-95ed-441d3e37574b",
+   "id": "turniere-01a278e4-f28f-75c6-af69-32e82c67f00c",
    "titel": "Rabbit - Turnier",
    "kategorie": "einsteiger",
    "datum": "2027-08-21",
@@ -1094,7 +1238,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-630d-7312-95ed-441d3f1610f1",
+   "id": "turniere-01a278e4-f28f-7a10-af69-32e82d3e5988",
    "titel": "DiDaGo am Nachmittag Loch 10-18",
    "kategorie": "damengolf",
    "datum": "2027-08-24",
@@ -1106,7 +1250,19 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-630d-75df-95ed-441d3fa6f7cd",
+   "id": "turniere-01a278e4-f28f-7e2d-af69-32e82da3a043",
+   "titel": "Amigo Loch 10-18",
+   "kategorie": "herrengolf",
+   "datum": "2027-08-25",
+   "uhrzeit": "16:00",
+   "ende": "",
+   "text": "Einzel · Stableford · 9 Löcher · Tee 10, 16:00 Uhr · Herrengolf Nachmittags · Der Veranstaltungsort kann von der angegebenen Adresse abweichen.",
+   "link": "https://www.pccaddie.net/clubs/0493312/app.php?cat=ts_calendar&club=537&year=2027&id=3699503&sub=detail",
+   "linktext": "Anmelden in PC CADDIE",
+   "quelle": "pccaddie"
+  },
+  {
+   "id": "turniere-01a278e4-f290-71f3-9141-fb1c8834d6aa",
    "titel": "DiDaGo Nachmittags Spezial \"Birdie & Newcomerin\"\nLoch 10-18",
    "kategorie": "damengolf",
    "datum": "2027-08-31",
@@ -1118,7 +1274,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-630d-78b4-95ed-441d409543f7",
+   "id": "turniere-01a278e4-f290-75db-9141-fb1c88623ea6",
    "titel": "DiDaGo am Nachmittag - 18-Loch",
    "kategorie": "damengolf",
    "datum": "2027-09-07",
@@ -1130,7 +1286,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-630d-7b81-95ed-441d4129a951",
+   "id": "turniere-01a278e4-f290-79a5-9141-fb1c887123b7",
    "titel": "DiDaGo am Nachmittag Loch 1-9",
    "kategorie": "damengolf",
    "datum": "2027-09-07",
@@ -1142,7 +1298,19 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-630d-7e4d-95ed-441d41cc6bae",
+   "id": "turniere-01a278e4-f290-7d85-9141-fb1c88f6574d",
+   "titel": "Amigo Loch 1-9",
+   "kategorie": "herrengolf",
+   "datum": "2027-09-08",
+   "uhrzeit": "16:00",
+   "ende": "",
+   "text": "Einzel · Stableford · 9 Löcher · Tee 1, 16:00 Uhr · Herrengolf Nachmittags · Der Veranstaltungsort kann von der angegebenen Adresse abweichen.",
+   "link": "https://www.pccaddie.net/clubs/0493312/app.php?cat=ts_calendar&club=537&year=2027&id=3699509&sub=detail",
+   "linktext": "Anmelden in PC CADDIE",
+   "quelle": "pccaddie"
+  },
+  {
+   "id": "turniere-01a278e4-f291-7147-b2ab-660a5571906f",
    "titel": "DiDaGo am Nachmittag Loch 10-18",
    "kategorie": "damengolf",
    "datum": "2027-09-14",
@@ -1154,7 +1322,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-630e-711a-9f21-200fba099483",
+   "id": "turniere-01a278e4-f291-7522-b2ab-660a56597961",
    "titel": "After Work-Turnier Loch 10-18",
    "kategorie": "turniere",
    "datum": "2027-09-17",
@@ -1166,7 +1334,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-630e-73fb-9f21-200fbaff3001",
+   "id": "turniere-01a278e4-f291-78f5-b2ab-660a574f8169",
    "titel": "Rabbit - Turnier",
    "kategorie": "einsteiger",
    "datum": "2027-09-18",
@@ -1178,7 +1346,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-630e-76d0-9f21-200fbb75e526",
+   "id": "turniere-01a278e4-f291-7cbc-b2ab-660a57baf256",
    "titel": "Monatspokal September 2027*",
    "kategorie": "turniere",
    "datum": "2027-09-19",
@@ -1190,7 +1358,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-630e-79a1-9f21-200fbc35fbb7",
+   "id": "turniere-01a278e4-f292-7097-b37d-d41b3ffb39ca",
    "titel": "DiDaGo am Nachmittag - 18-Loch \"Spezial\"",
    "kategorie": "damengolf",
    "datum": "2027-09-21",
@@ -1202,7 +1370,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-630e-7c97-9f21-200fbc50d9a3",
+   "id": "turniere-01a278e4-f292-7472-b37d-d41b4045e7de",
    "titel": "DiDaGo am Nachmittag Loch 1-9 \"Spezial\"",
    "kategorie": "damengolf",
    "datum": "2027-09-21",
@@ -1214,7 +1382,19 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-630e-7f6c-9f21-200fbcc03a60",
+   "id": "turniere-01a278e4-f292-7841-b37d-d41b409cce63",
+   "titel": "Amigo Loch 10-18",
+   "kategorie": "herrengolf",
+   "datum": "2027-09-22",
+   "uhrzeit": "16:00",
+   "ende": "",
+   "text": "Einzel · Stableford · 9 Löcher · Tee 10, 16:00 Uhr · Herrengolf Nachmittags · Der Veranstaltungsort kann von der angegebenen Adresse abweichen.",
+   "link": "https://www.pccaddie.net/clubs/0493312/app.php?cat=ts_calendar&club=537&year=2027&id=3699512&sub=detail",
+   "linktext": "Anmelden in PC CADDIE",
+   "quelle": "pccaddie"
+  },
+  {
+   "id": "turniere-01a278e4-f292-7c20-b37d-d41b409f0b74",
    "titel": "DiDaGo am Nachmittag Loch 10-18",
    "kategorie": "damengolf",
    "datum": "2027-09-28",
@@ -1226,7 +1406,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-630f-7239-9663-74885d980928",
+   "id": "turniere-01a278e4-f292-7feb-b37d-d41b419d5473",
    "titel": "After Work-Turnier Loch 1-9",
    "kategorie": "turniere",
    "datum": "2027-10-01",
@@ -1238,7 +1418,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-630f-7533-9663-74885e228fe1",
+   "id": "turniere-01a278e4-f293-73c2-a36b-7d0cff625108",
    "titel": "DiDaGo am Nachmittag Loch 1-9",
    "kategorie": "damengolf",
    "datum": "2027-10-05",
@@ -1250,7 +1430,19 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-630f-7810-9663-74885ee8e86a",
+   "id": "turniere-01a278e4-f293-77d7-a36b-7d0d003a5b6e",
+   "titel": "Amigo Loch 1-9",
+   "kategorie": "herrengolf",
+   "datum": "2027-10-06",
+   "uhrzeit": "16:00",
+   "ende": "",
+   "text": "Einzel · Stableford · 9 Löcher · Tee 1, 16:00 Uhr · Herrengolf Nachmittags · Der Veranstaltungsort kann von der angegebenen Adresse abweichen.",
+   "link": "https://www.pccaddie.net/clubs/0493312/app.php?cat=ts_calendar&club=537&year=2027&id=3699515&sub=detail",
+   "linktext": "Anmelden in PC CADDIE",
+   "quelle": "pccaddie"
+  },
+  {
+   "id": "turniere-01a278e4-f293-7bd7-a36b-7d0d0121af69",
    "titel": "Monatspokal Oktober 2027*",
    "kategorie": "turniere",
    "datum": "2027-10-10",
@@ -1262,7 +1454,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-630f-7af5-9663-74885faaff16",
+   "id": "turniere-01a278e4-f293-7f81-a36b-7d0d021b6781",
    "titel": "DiDaGo am Nachmittag Loch 10-18",
    "kategorie": "damengolf",
    "datum": "2027-10-12",
@@ -1274,7 +1466,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-630f-7db6-9663-7488605cdc5b",
+   "id": "turniere-01a278e4-f294-731a-9c70-4f9ebfaa0bb9",
    "titel": "After Work-Turnier Loch 10-18",
    "kategorie": "turniere",
    "datum": "2027-10-15",
@@ -1286,7 +1478,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-6310-7083-946b-2696e24be755",
+   "id": "turniere-01a278e4-f294-76e1-9c70-4f9ebfb1874a",
    "titel": "Rabbit - Turnier",
    "kategorie": "einsteiger",
    "datum": "2027-10-16",
@@ -1298,7 +1490,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-6310-7360-946b-2696e2ad59db",
+   "id": "turniere-01a278e4-f294-7a93-9c70-4f9ec060ccd2",
    "titel": "DiDaGo am Nachmittag Loch 1-9",
    "kategorie": "damengolf",
    "datum": "2027-10-19",
@@ -1310,7 +1502,19 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "turniere-01a265b9-6310-762d-946b-2696e2db02c7",
+   "id": "turniere-01a278e4-f294-7e51-9c70-4f9ec0e9d1da",
+   "titel": "Amigo Loch 10-18",
+   "kategorie": "herrengolf",
+   "datum": "2027-10-20",
+   "uhrzeit": "16:00",
+   "ende": "",
+   "text": "Einzel · Stableford · 9 Löcher · Tee 10, 16:00 Uhr · Herrengolf Nachmittags · Der Veranstaltungsort kann von der angegebenen Adresse abweichen.",
+   "link": "https://www.pccaddie.net/clubs/0493312/app.php?cat=ts_calendar&club=537&year=2027&id=3699518&sub=detail",
+   "linktext": "Anmelden in PC CADDIE",
+   "quelle": "pccaddie"
+  },
+  {
+   "id": "turniere-01a278e4-f295-71fb-99b7-062797ca48ab",
    "titel": "DiDaGo am Nachmittag Saisonabschluß 2026\nKanonenstart 14:30 Uhr",
    "kategorie": "damengolf",
    "datum": "2027-10-26",
@@ -1322,7 +1526,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "kurse-01a265b9-650a-766e-82c8-f5edd5b90cff",
+   "id": "kurse-01a278e4-f527-70f5-b8e4-ab27a4124c17",
    "titel": "Fit durch den Winter mit Jerome",
    "kategorie": "kurse",
    "datum": "2026-10-14",
@@ -1334,7 +1538,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "kurse-01a265b9-650b-7497-a6cb-1517d24735c1",
+   "id": "kurse-01a278e4-f527-758d-b8e4-ab27a4bc811b",
    "titel": "Fit durch den Winter mit Jerome",
    "kategorie": "kurse",
    "datum": "2026-10-14",
@@ -1346,7 +1550,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "kurse-01a265b9-650b-7cfd-a6cb-1517d2859b73",
+   "id": "kurse-01a278e4-f527-791e-b8e4-ab27a4ed9765",
    "titel": "Fit durch den Winter mit Jerome",
    "kategorie": "kurse",
    "datum": "2026-10-17",
@@ -1358,19 +1562,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "kurse-01a265b9-650c-7589-a075-c62e96762b37",
-   "titel": "Platzreife-Kurs - Ihre Zulassung zum Golfspiel nach DGV-Standards",
-   "kategorie": "einsteiger",
-   "datum": "2026-10-24",
-   "uhrzeit": "10:00",
-   "ende": "",
-   "text": "Kurs · Der Veranstaltungsort kann von der angegebenen Adresse abweichen.",
-   "link": "https://www.pccaddie.net/clubs/0493312/app.php?cat=ts_calendar_course&club=537&year=2026&id=3210023&sub=detail",
-   "linktext": "Anmelden in PC CADDIE",
-   "quelle": "pccaddie"
-  },
-  {
-   "id": "kurse-01a265b9-650c-7d6c-a075-c62e96d5767d",
+   "id": "kurse-01a278e4-f527-7c2d-b8e4-ab27a544da57",
    "titel": "Platzreife-Kurs - Ihre Zulassung zum Golfspiel nach DGV-Standards",
    "kategorie": "einsteiger",
    "datum": "2027-02-13",
@@ -1382,7 +1574,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "kurse-01a265b9-650d-752f-a564-a48e61a89656",
+   "id": "kurse-01a278e4-f527-7f1e-b8e4-ab27a601714b",
    "titel": "Platzreife-Kurs - Ihre Zulassung zum Golfspiel nach DGV-Standards.",
    "kategorie": "einsteiger",
    "datum": "2027-03-08",
@@ -1394,7 +1586,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "kurse-01a265b9-650d-7cf9-a564-a48e62933299",
+   "id": "kurse-01a278e4-f528-71f7-86d0-76fd51c5aee0",
    "titel": "Platzreife-Kurs - Ihre Zulassung zum Golfspiel nach DGV-Standards",
    "kategorie": "einsteiger",
    "datum": "2027-03-11",
@@ -1406,7 +1598,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "kurse-01a265b9-650e-7497-9fc6-211ed9291725",
+   "id": "kurse-01a278e4-f528-74ed-86d0-76fd51d15f05",
    "titel": "Platzreife-Kurs - Ihre Zulassung zum Golfspiel nach DGV-Standards",
    "kategorie": "einsteiger",
    "datum": "2027-04-02",
@@ -1418,7 +1610,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "kurse-01a265b9-650e-7db6-9fc6-211ed94af415",
+   "id": "kurse-01a278e4-f528-77ca-86d0-76fd51ec942a",
    "titel": "Platzreife-Kurs - Ihre Zulassung zum Golfspiel nach DGV-Standards",
    "kategorie": "einsteiger",
    "datum": "2027-04-17",
@@ -1430,7 +1622,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "kurse-01a265b9-650f-75a1-b298-d55712b5436e",
+   "id": "kurse-01a278e4-f528-7aac-86d0-76fd526edb47",
    "titel": "Platzreife-Kurs - Ihre Zulassung zum Golfspiel nach DGV-Standards.",
    "kategorie": "einsteiger",
    "datum": "2027-05-03",
@@ -1442,7 +1634,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "kurse-01a265b9-650f-7d8d-b298-d55712d45b70",
+   "id": "kurse-01a278e4-f528-7d81-86d0-76fd527ac486",
    "titel": "Platzreife-Kurs - Ihre Zulassung zum Golfspiel nach DGV-Standards",
    "kategorie": "einsteiger",
    "datum": "2027-05-06",
@@ -1454,7 +1646,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "kurse-01a265b9-6510-7537-88ee-599ffbd468d4",
+   "id": "kurse-01a278e4-f529-7056-b801-bd754cf92966",
    "titel": "Platzreife-Kurs - Ihre Zulassung zum Golfspiel nach DGV-Standards",
    "kategorie": "einsteiger",
    "datum": "2027-06-04",
@@ -1466,7 +1658,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "kurse-01a265b9-6510-7cf9-88ee-599ffbe7d6b8",
+   "id": "kurse-01a278e4-f529-733f-b801-bd754d86d526",
    "titel": "Platzreife-Kurs - Ihre Zulassung zum Golfspiel nach DGV-Standards",
    "kategorie": "einsteiger",
    "datum": "2027-06-19",
@@ -1478,7 +1670,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "kurse-01a265b9-6511-7487-b177-880826d42498",
+   "id": "kurse-01a278e4-f529-7618-b801-bd754dcbbefe",
    "titel": "Platzreife-Kurs - Ihre Zulassung zum Golfspiel nach DGV-Standards.",
    "kategorie": "einsteiger",
    "datum": "2027-07-05",
@@ -1490,7 +1682,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "kurse-01a265b9-6511-7c3d-b177-8808271aca51",
+   "id": "kurse-01a278e4-f529-78f1-b801-bd754e042ab3",
    "titel": "Platzreife-Kurs - Ihre Zulassung zum Golfspiel nach DGV-Standards",
    "kategorie": "einsteiger",
    "datum": "2027-07-08",
@@ -1502,7 +1694,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "kurse-01a265b9-6512-73ef-bb4a-a6487de1c13c",
+   "id": "kurse-01a278e4-f529-7bce-b801-bd754e5d5b14",
    "titel": "Platzreife-Kurs - Ihre Zulassung zum Golfspiel nach DGV-Standards",
    "kategorie": "einsteiger",
    "datum": "2027-08-13",
@@ -1514,7 +1706,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "kurse-01a265b9-6512-7cc8-bb4a-a6487e8c63fc",
+   "id": "kurse-01a278e4-f529-7e9f-b801-bd754eaeed56",
    "titel": "Platzreife-Kurs - Ihre Zulassung zum Golfspiel nach DGV-Standards",
    "kategorie": "einsteiger",
    "datum": "2027-08-21",
@@ -1526,7 +1718,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "kurse-01a265b9-6513-7445-aee0-64c15f2b8ec8",
+   "id": "kurse-01a278e4-f52a-7170-8038-4b16207d9e50",
    "titel": "Platzreife-Kurs - Ihre Zulassung zum Golfspiel nach DGV-Standards.",
    "kategorie": "einsteiger",
    "datum": "2027-09-06",
@@ -1538,7 +1730,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "kurse-01a265b9-6513-7b53-aee0-64c16018ff3d",
+   "id": "kurse-01a278e4-f52a-746e-8038-4b1620840057",
    "titel": "Platzreife-Kurs - Ihre Zulassung zum Golfspiel nach DGV-Standards",
    "kategorie": "einsteiger",
    "datum": "2027-09-09",
@@ -1550,7 +1742,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "kurse-01a265b9-6514-730a-b041-8171dd717e6a",
+   "id": "kurse-01a278e4-f52a-7743-8038-4b162107da17",
    "titel": "Platzreife-Kurs - Ihre Zulassung zum Golfspiel nach DGV-Standards",
    "kategorie": "einsteiger",
    "datum": "2027-10-23",
@@ -1562,7 +1754,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "events-01a265b9-6686-7fc6-9d07-8b68f25125e2",
+   "id": "events-01a278e4-f690-7f89-a7f3-92e0bd43282d",
    "titel": "Frühschoppen (Get-Together 2027)",
    "kategorie": "clubleben",
    "datum": "2027-01-31",
@@ -1574,7 +1766,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "events-01a265b9-6687-7a5a-91df-4c8065b3b2fe",
+   "id": "events-01a278e4-f691-79d2-ab65-07c49aaaa9a3",
    "titel": "Mitgliederinformationsabend: digitaler Ausweis, RPR Runde, Pc Caddie APP, sowie die brandneue App des DGV",
    "kategorie": "clubleben",
    "datum": "2027-02-18",
@@ -1586,7 +1778,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "events-01a265b9-6688-7093-956a-44c675eee2a8",
+   "id": "events-01a278e4-f692-712f-8f59-49de13372530",
    "titel": "Heimspiel AK-50",
    "kategorie": "clubleben",
    "datum": "2027-04-10",
@@ -1598,7 +1790,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "events-01a265b9-6688-7706-956a-44c676e4b050",
+   "id": "events-01a278e4-f692-7933-8f59-49de1370afa0",
    "titel": "Golfentdeckungsreise - Entdecken Sie den Spaß am Golfen!",
    "kategorie": "einsteiger",
    "datum": "2027-04-17",
@@ -1610,7 +1802,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "events-01a265b9-6688-7ced-956a-44c677966e68",
+   "id": "events-01a278e4-f693-7097-b637-d0fc87a1a99b",
    "titel": "Heimspiel AK-70-1",
    "kategorie": "clubleben",
    "datum": "2027-04-23",
@@ -1622,7 +1814,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "events-01a265b9-6689-7326-9359-cd44a9bc8bdb",
+   "id": "events-01a278e4-f693-7991-b637-d0fc87eb390c",
    "titel": "Golfentdeckungsreise - Entdecken Sie den Spaß am Golfen!",
    "kategorie": "einsteiger",
    "datum": "2027-05-22",
@@ -1634,7 +1826,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "events-01a265b9-6689-7953-9359-cd44a9c25335",
+   "id": "events-01a278e4-f694-7174-a6e2-fc45a2fe68ea",
    "titel": "Golfentdeckungsreise - Entdecken Sie den Spaß am Golfen!",
    "kategorie": "einsteiger",
    "datum": "2027-06-12",
@@ -1646,7 +1838,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "events-01a265b9-6689-7f58-9359-cd44a9d7b0d1",
+   "id": "events-01a278e4-f694-792f-a6e2-fc45a36b54fd",
    "titel": "Golfentdeckungsreise - Entdecken Sie den Spaß am Golfen!",
    "kategorie": "einsteiger",
    "datum": "2027-06-26",
@@ -1658,7 +1850,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "events-01a265b9-668a-7493-be0e-331c087f5b5d",
+   "id": "events-01a278e4-f694-7fc2-a6e2-fc45a3eeb0a3",
    "titel": "Heimspiel AK-30-Damen 1+2",
    "kategorie": "damengolf",
    "datum": "2027-07-03",
@@ -1670,7 +1862,19 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "events-01a265b9-668a-7b3b-be0e-331c0952ebcb",
+   "id": "events-01a278e4-f695-7666-a69e-85d37f6c37a7",
+   "titel": "Heimspiel AK-50-III",
+   "kategorie": "clubleben",
+   "datum": "2027-07-10",
+   "uhrzeit": "",
+   "ende": "",
+   "text": "Veranstaltung · Kapitän: Franz Lehmann · Der Veranstaltungsort kann von der angegebenen Adresse abweichen.",
+   "link": "https://www.pccaddie.net/clubs/0493312/app.php?cat=ts_calendar_event&club=537&year=2027&id=3699521&sub=detail",
+   "linktext": "Anmelden in PC CADDIE",
+   "quelle": "pccaddie"
+  },
+  {
+   "id": "events-01a278e4-f695-7e2d-a69e-85d37feee5e1",
    "titel": "Golfentdeckungsreise - Entdecken Sie den Spaß am Golfen!",
    "kategorie": "einsteiger",
    "datum": "2027-07-10",
@@ -1682,7 +1886,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "events-01a265b9-668b-7189-80a2-4d5698f739d6",
+   "id": "events-01a278e4-f696-7599-ad86-708e70a29821",
    "titel": "Golfentdeckungsreise - Entdecken Sie den Spaß am Golfen!",
    "kategorie": "einsteiger",
    "datum": "2027-07-24",
@@ -1694,7 +1898,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "events-01a265b9-668b-77ae-80a2-4d5699ce57b6",
+   "id": "events-01a278e4-f696-7d33-ad86-708e70b1595a",
    "titel": "Golfentdeckungsreise - Entdecken Sie den Spaß am Golfen!",
    "kategorie": "einsteiger",
    "datum": "2027-08-07",
@@ -1706,7 +1910,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "events-01a265b9-668b-7da1-80a2-4d569a30dede",
+   "id": "events-01a278e4-f697-74a7-b4c3-c38bb70f4f44",
    "titel": "Golfentdeckungsreise - Entdecken Sie den Spaß am Golfen!",
    "kategorie": "einsteiger",
    "datum": "2027-08-21",
@@ -1718,7 +1922,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "events-01a265b9-668c-7399-b55b-55ca2e032e41",
+   "id": "events-01a278e4-f697-7c9f-b4c3-c38bb7ea739c",
    "titel": "Golfentdeckungsreise - Entdecken Sie den Spaß am Golfen!",
    "kategorie": "einsteiger",
    "datum": "2027-09-11",
@@ -1730,7 +1934,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "events-01a265b9-668c-79a1-b55b-55ca2e40cfdf",
+   "id": "events-01a278e4-f698-7424-94a7-8dae4b9a0893",
    "titel": "Golfentdeckungsreise - Entdecken Sie den Spaß am Golfen!",
    "kategorie": "einsteiger",
    "datum": "2027-09-18",
@@ -1742,7 +1946,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "events-01a265b9-668c-7f95-b55b-55ca2f22ad81",
+   "id": "events-01a278e4-f698-7bba-94a7-8dae4bf16559",
    "titel": "Golfentdeckungsreise - Entdecken Sie den Spaß am Golfen!",
    "kategorie": "einsteiger",
    "datum": "2027-10-09",
@@ -1754,7 +1958,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "events-01a265b9-668d-7578-9261-97c82ce839ab",
+   "id": "events-01a278e4-f699-7326-9355-cbb4c5ef03a9",
    "titel": "Golfentdeckungsreise - Entdecken Sie den Spaß am Golfen!",
    "kategorie": "einsteiger",
    "datum": "2027-10-16",
@@ -1766,7 +1970,7 @@
    "quelle": "pccaddie"
   },
   {
-   "id": "events-01a265b9-668d-7b78-9261-97c82d62700b",
+   "id": "events-01a278e4-f699-7abc-9355-cbb4c6ddf10d",
    "titel": "Golfentdeckungsreise - Entdecken Sie den Spaß am Golfen!",
    "kategorie": "einsteiger",
    "datum": "2027-11-06",
