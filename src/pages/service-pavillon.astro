@@ -8,6 +8,9 @@ import Kontaktformular from '../components/Kontaktformular.astro';
 import z from '../data/oeffnungszeiten.json';
 import p from '../data/personen.json';
 import club from '../data/club.json';
+const heuteIso = new Date().toISOString().slice(0, 10);
+const spAbweichend = ((z.servicePavillon as any).ausnahmen ?? []).filter((a: any) => a.bis >= heuteIso);
+const datumKurz = (iso: string) => { const [j, m, t] = iso.split('-'); return `${+t}.${+m}.`; };
 ---
 <Basis titel="Service-Pavillon" beschreibung="Service-Pavillon des Golfclub Euregio: Anmeldung, Startzeiten, Shop, Fitting und Öffnungszeiten.">
   <Seitenkopf titel="Service-Pavillon" text="Anmeldung, Startzeiten, Shop und Fitting: Ihr erster Weg auf der Anlage." bild="shop-bekleidung" bildAlt="" position="50% 20%" bereich={{ titel: 'Spielen' }} />
@@ -27,6 +30,7 @@ import club from '../data/club.json';
           <caption>Öffnungszeiten</caption>
           <tbody>{z.servicePavillon.tage.map((t) => <tr data-tag={t.tag}><th scope="row">{t.tag}</th><td>{t.zeit}</td></tr>)}</tbody>
         </table>
+        {spAbweichend.length > 0 && <p style="margin:.8rem 1rem 1rem"><strong>Abweichend: {spAbweichend.map((a: any) => `${datumKurz(a.von)}${a.bis !== a.von ? `–${datumKurz(a.bis)}` : ''}: ${a.zeit.replace(/ bis .*$/, "")}`).join(' · ')}</strong></p>}
         {z.servicePavillon.hinweis && <p class="leise" style="margin:.8rem 1rem 1rem">{z.servicePavillon.hinweis}.</p>}
       </div>
     </div>

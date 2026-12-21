@@ -6,6 +6,9 @@ import Symbol from '../components/Symbol.astro';
 import Kontaktformular from '../components/Kontaktformular.astro';
 import club from '../data/club.json';
 import z from '../data/oeffnungszeiten.json';
+const heuteIso = new Date().toISOString().slice(0, 10);
+const spAbweichend = ((z.servicePavillon as any).ausnahmen ?? []).filter((a: any) => a.bis >= heuteIso);
+const datumKurz = (iso: string) => { const [j, m, t] = iso.split('-'); return `${+t}.${+m}.`; };
 ---
 <Basis titel="Kontakt und Anfahrt" beschreibung="Kontakt, Öffnungszeiten und Anfahrt zum Golfclub Euregio Bad Bentheim.">
   <Seitenkopf titel="Kontakt und Anfahrt" text={`${club.name} · ${club.strasse} · ${club.ort}`} bild="weg-unter-baeumen" bildAlt="" />
@@ -25,6 +28,7 @@ import z from '../data/oeffnungszeiten.json';
         </div>
         <div class="tabelle-huelle" tabindex="0">
           <table><caption>Service-Pavillon</caption><tbody>{z.servicePavillon.tage.map((t) => <tr data-tag={t.tag}><th scope="row">{t.tag}</th><td>{t.zeit}</td></tr>)}</tbody></table>
+          {spAbweichend.length > 0 && <p style="margin:.8rem 1rem 1rem"><strong>Abweichend: {spAbweichend.map((a: any) => `${datumKurz(a.von)}${a.bis !== a.von ? `–${datumKurz(a.bis)}` : ''}: ${a.zeit.replace(/ bis .*$/, "")}`).join(' · ')}</strong></p>}
         </div>
       </div>
     </div>
